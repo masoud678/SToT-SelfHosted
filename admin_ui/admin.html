@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Admin — SToT</title>
+<link rel="icon" href="/static/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+<div class="admin">
+  <header class="admin-top">
+    <a class="brand" href="/"><img src="/static/img/logo.svg" alt="" class="brand-logo"><span>SToT</span></a>
+    <span class="admin-badge">Owner dashboard</span>
+  </header>
+  <p class="admin-sub" id="generated">Loading…</p>
+  <section class="card"><h2>Alerts <button class="btn-ghost small" id="eventsRead" type="button">Mark all read</button></h2><ul class="small" id="eventList"><li class="muted">No alerts.</li></ul></section>
+  <section class="card"><h2>ILIE Archive Milestones</h2><p id="ilieMilestone" role="status">Checking eligible records…</p><p class="small muted" id="ilieNotice"></p></section>
+
+  <section class="card wide" id="researchDash"><h2>Research dashboard <span class="muted small">production data only: real consented records</span></h2>
+    <div class="tiles" id="rdTiles"></div>
+    <p class="small" id="rdMilestone"></p><div class="bar-track" aria-hidden="true"><div class="bar-fill" id="rdMilestoneBar" style="width:0"></div></div>
+    <p class="small" id="rdRejected"></p>
+    <h3 class="small">Records per week</h3><ul class="bars" id="rdWeekly"></ul>
+    <h3 class="small">Topics</h3><ul class="bars" id="rdTopics"></ul>
+    <h3 class="small">Languages</h3><ul class="bars" id="rdLangs"></ul>
+    <p class="small" id="rdTrend"></p><p class="small" id="rdQuality"></p>
+  </section>
+
+  <section class="card wide" id="learningDash"><h2>ILIE learning pipeline <span class="muted small">evaluated on isolated authored test datasets, not production data</span></h2>
+    <p class="small" id="lpStatus"></p><p class="small" id="lpEligibility"></p>
+    <table class="tbl small"><thead><tr><th>Version</th><th>Kind</th><th>Status</th><th>Macro-F1</th><th>EN</th><th>FA</th><th>Gate</th></tr></thead><tbody id="lpVersions"></tbody></table>
+    <ul class="small" id="lpReasons"></ul>
+    <div class="row-actions">
+      <button class="btn-secondary small" id="lpEvalRules" type="button">Evaluate rules-v2</button>
+      <button class="btn-secondary small" id="lpEvalNb" type="button">Evaluate learned candidate</button>
+      <input id="lpConfirm" class="small" placeholder="Type PROMOTE nb-... or ROLLBACK" autocomplete="off" aria-label="Confirmation">
+      <button class="btn-secondary small" id="lpPromote" type="button">Promote</button>
+      <button class="btn-secondary small" id="lpRollback" type="button">Roll back</button>
+    </div>
+    <p class="small muted">Nothing trains or activates automatically. Promotion needs a passing quality gate and a typed confirmation.</p>
+    <h3 class="small">Learning audit log</h3><ul class="small" id="lpAudit"></ul>
+  </section>
+
+  <section class="card wide" id="cxDash"><h2>ILIE Content Intelligence <span class="muted small">admin only &middot; authorized account analytics (never mixed with research records) &middot; schema 6.0</span></h2>
+    <div class="row-actions"><button class="btn-secondary small" id="cxRefresh" type="button">Update analysis</button><span class="small" id="cxRefreshState"></span></div>
+    <div class="tiles" id="cxTiles"></div>
+    <h3 class="small">Data quality and learning readiness</h3><ul class="small" id="cxQuality"></ul>
+    <h3 class="small">Filters</h3>
+    <div class="row-actions">
+      <input id="cxfAccount" class="small" placeholder="Account" aria-label="Account" autocomplete="off"><input id="cxfFrom" class="small" type="date" aria-label="From date"><input id="cxfTo" class="small" type="date" aria-label="To date">
+      <input id="cxfTopic" class="small" placeholder="Topic" aria-label="Topic" autocomplete="off"><input id="cxfSub" class="small" placeholder="Subtopic" aria-label="Subtopic" autocomplete="off">
+      <input id="cxfLang" class="small" placeholder="Language (en, fa)" aria-label="Language" autocomplete="off"><input id="cxfHook" class="small" placeholder="Hook type" aria-label="Hook type" autocomplete="off">
+      <input id="cxfMin" class="small" type="number" placeholder="Min s" aria-label="Minimum duration"><input id="cxfMax" class="small" type="number" placeholder="Max s" aria-label="Maximum duration">
+      <input id="cxfFormat" class="small" placeholder="Content format" aria-label="Content format" autocomplete="off">
+      <select id="cxfTier" class="small" aria-label="Performance tier"><option value="">Any performance</option><option value="top">Top</option><option value="middle">Middle</option><option value="low">Low</option></select>
+      <button class="btn-secondary small" id="cxApply" type="button">Apply filters</button>
+    </div>
+    <p class="small" id="cxPostsInfo"></p>
+    <table class="tbl small"><thead><tr><th>Account</th><th>Published</th><th>Topic</th><th>Hook</th><th>Format</th><th>Duration</th><th>Views</th><th>Percentile</th><th>Tier</th><th>Obs.</th></tr></thead><tbody id="cxPosts"></tbody></table>
+    <h3 class="small">Performance associations (age-adjusted peer percentile; descriptive, not causal)</h3>
+    <div id="cxBars"></div>
+    <h3 class="small">Virality ranking (top posts inside comparable groups)</h3>
+    <table class="tbl small"><thead><tr><th>Account</th><th>Topic</th><th>Hook</th><th>Views</th><th>Percentile</th><th>Tier</th></tr></thead><tbody id="cxViral"></tbody></table>
+    <h3 class="small">Account comparison</h3>
+    <table class="tbl small"><thead><tr><th>Account</th><th>Followers</th><th>Analysed posts</th><th>Median views</th><th>Median eng. rate</th><th>Derived category</th><th>Main topics</th></tr></thead><tbody id="cxAccounts"></tbody></table>
+    <h3 class="small">Trends</h3><p class="small" id="cxTrends"></p><div id="cxWeekly"></div>
+    <h3 class="small">Brand strategy</h3><p class="small" id="cxBrand"></p><div id="cxRecs"></div>
+    <h3 class="small">Owner content tracking and experiments</h3><p class="small" id="cxOwner"></p><ul class="small" id="cxExps"></ul>
+    <div class="row-actions"><input id="cxExpHyp" class="small" placeholder="Hypothesis" aria-label="Hypothesis"><input id="cxExpVar" class="small" placeholder="Variable" aria-label="Variable">
+      <input id="cxExpA" class="small" placeholder="Variant A shortcodes (comma)" aria-label="Variant A"><input id="cxExpB" class="small" placeholder="Variant B shortcodes (comma)" aria-label="Variant B">
+      <label class="small"><input id="cxExpCtl" type="checkbox"> controlled</label><button class="btn-secondary small" id="cxExpAdd" type="button">Add experiment</button></div>
+    <h3 class="small">JSON exports</h3>
+    <div class="row-actions">
+      <select id="cxMode" class="small" aria-label="Export mode"><option value="master">Master export</option><option value="profile">Profile export</option><option value="batch">Batch export</option><option value="single_post">Single post export</option></select>
+      <input id="cxShort" class="small" placeholder="Post shortcode" aria-label="Post shortcode" autocomplete="off"><input id="cxUser" class="small" placeholder="Account username" aria-label="Account username" autocomplete="off">
+      <select id="cxJob" class="small" aria-label="Batch job"><option value="">Select a batch job</option></select>
+      <select id="cxFmt" class="small" aria-label="Format"><option value="json">JSON</option><option value="jsonl">JSONL</option><option value="json.gz">JSON (gzip)</option><option value="jsonl.gz">JSONL (gzip)</option></select>
+      <input id="cxSince" class="small" type="date" aria-label="Only changed since" title="Incremental: only posts observed or analysed after this date">
+    </div>
+    <div class="row-actions"><button class="btn-secondary small" id="cxPreview" type="button">Preview &amp; validate</button><input id="cxConfirm" class="small" placeholder="Type EXPORT to download" autocomplete="off" aria-label="Confirmation"><button class="btn-secondary small" id="cxDownload" type="button">Download</button></div>
+    <p class="small" id="cxExportStatus">Not checked yet.</p>
+    <h3 class="small">Learning (pattern model and taxonomy refinement)</h3><p class="small" id="cxLearn"></p>
+    <table class="tbl small"><thead><tr><th>Version</th><th>Kind</th><th>Status</th><th>Posts</th><th>Result</th></tr></thead><tbody id="cxVersions"></tbody></table>
+    <div class="row-actions"><button class="btn-secondary small" id="cxEvalPat" type="button">Evaluate pattern candidate</button><button class="btn-secondary small" id="cxEvalTax" type="button">Evaluate taxonomy candidate</button>
+      <input id="cxLConfirm" class="small" placeholder="PROMOTE cx...-... or ROLLBACK" autocomplete="off" aria-label="Learning confirmation"><button class="btn-secondary small" id="cxPromote" type="button">Promote</button><button class="btn-secondary small" id="cxRollback" type="button">Roll back</button></div>
+    <p class="small muted">Nothing activates automatically; unproven or inferior candidates are rejected by the gate.</p>
+  </section>
+
+  <section class="card wide" id="ilieExport"><h2>ILIE JSON export &amp; analytics <span class="muted small">admin only &middot; schema 5.0</span></h2>
+    <p class="small muted">Two separate streams: authorized account analytics (Meta data of connected/discovered accounts) and anonymous consent-based research records. Unavailable values stay null and are listed as missing.</p>
+    <div class="row-actions">
+      <select id="ieStream" class="small" aria-label="Stream"><option value="both">Both streams</option><option value="authorized">Authorized account analytics</option><option value="research">Research consent records</option></select>
+      <input id="ieFrom" class="small" type="date" aria-label="From date"><input id="ieTo" class="small" type="date" aria-label="To date">
+      <input id="ieCategory" class="small" placeholder="Category / topic" aria-label="Category" autocomplete="off">
+      <select id="iePerf" class="small" aria-label="Performance"><option value="">Any performance</option><option value="top">Top</option><option value="middle">Middle</option><option value="low">Low</option></select>
+    </div>
+    <div class="row-actions">
+      <button class="btn-secondary small" id="iePreview" type="button">Preview &amp; validate</button>
+      <input id="ieConfirm" class="small" placeholder="Type EXPORT to download" autocomplete="off" aria-label="Confirmation">
+      <button class="btn-secondary small" id="ieDownload" type="button">Download JSON</button>
+    </div>
+    <p class="small" id="ieStatus">Not checked yet.</p>
+    <h3 class="small">Learning (pattern-v1, CPU only)</h3>
+    <p class="small" id="ieLearning"></p>
+    <table class="tbl small"><thead><tr><th>Version</th><th>Status</th><th>Samples</th><th>Hold-out AUC</th><th>Gate</th></tr></thead><tbody id="ieVersions"></tbody></table>
+    <div class="row-actions">
+      <button class="btn-secondary small" id="ieAnalyze" type="button">Analyze new records</button>
+      <button class="btn-secondary small" id="ieEvaluate" type="button">Evaluate candidate</button>
+      <input id="ieLpConfirm" class="small" placeholder="Type PROMOTE pa-... or ROLLBACK" autocomplete="off" aria-label="Learning confirmation">
+      <button class="btn-secondary small" id="iePromote" type="button">Promote</button>
+      <button class="btn-secondary small" id="ieRollback" type="button">Roll back</button>
+    </div>
+    <p class="small muted">Nothing activates automatically. Inferior or unproven candidates are rejected by the gate.</p>
+  </section>
+
+  <section class="tiles" aria-label="Key figures">
+    <div class="tile"><span class="tile-label">Registered users</span><span class="tile-value" id="kUsers">–</span><span class="tile-note" id="kUsersNote"></span></div>
+    <div class="tile"><span class="tile-label">Active users (30 days)</span><span class="tile-value" id="kActive">–</span><span class="tile-note" id="kActiveNote"></span></div>
+    <div class="tile"><span class="tile-label">Transcription requests</span><span class="tile-value" id="kRequests">–</span><span class="tile-note" id="kRequestsNote"></span></div>
+    <div class="tile"><span class="tile-label">Success rate</span><span class="tile-value" id="kSuccess">–</span><span class="tile-note" id="kSuccessNote"></span></div>
+    <div class="tile"><span class="tile-label">Research participation</span><span class="tile-value" id="kResearch">–</span><span class="tile-note" id="kResearchNote"></span></div>
+    <div class="tile"><span class="tile-label">Research records</span><span class="tile-value" id="kRecords">–</span><span class="tile-note" id="kRecordsNote"></span></div>
+  </section>
+
+  <div class="admin-grid">
+    <section class="card">
+      <h2>Requests</h2>
+      <table class="kv-table" id="reqTable"></table>
+      <p class="muted small" id="windowNote"></p>
+    </section>
+
+    <section class="card">
+      <h2>Detected languages</h2>
+      <ul class="bars" id="langBars" aria-label="Completed transcripts by detected language"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Whisper performance</h2>
+      <table class="kv-table" id="perfTable"></table>
+    </section>
+
+    <section class="card">
+      <h2>Server resources</h2>
+      <div class="meter-row"><span>CPU</span><div class="meter" id="mCpu"><div></div></div><span class="meter-val" id="vCpu"></span></div>
+      <div class="meter-row"><span>RAM</span><div class="meter" id="mRam"><div></div></div><span class="meter-val" id="vRam"></span></div>
+      <div class="meter-row"><span>Disk</span><div class="meter" id="mDisk"><div></div></div><span class="meter-val" id="vDisk"></span></div>
+      <p class="muted small" id="sysNote"></p>
+    </section>
+
+    <section class="card wide">
+      <h2>Research</h2>
+      <p class="small" id="researchMeta"></p>
+      <div class="meter-row"><span>Storage</span><div class="meter" id="mStore"><div></div></div><span class="meter-val" id="vStore"></span></div>
+      <table class="data-table" id="catTable">
+        <thead><tr><th>Data category</th><th>Status</th><th>Participants</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card wide">
+      <h2>Feature flags <span class="muted small">(read-only — change in server configuration)</span></h2>
+      <table class="data-table" id="flagTable"><tbody></tbody></table>
+    </section>
+
+    <section class="card wide">
+      <h2>Research export &amp; retention</h2>
+      <p class="small muted">Exports contain only records still covered by each participant's current consent and within retention. The file is encrypted with your passphrase; decrypt it offline with <code>tools/decrypt_research_export.py</code>.</p>
+      <form class="admin-form" id="exportForm" autocomplete="off">
+        <label class="small"><input type="checkbox" id="ilieOnly"> ILIE per-video records only</label>
+        <label class="small" for="ilieFrom">Collected from (UTC)</label><input class="text-input" type="date" id="ilieFrom">
+        <label class="small" for="ilieTo">Collected through (UTC)</label><input class="text-input" type="date" id="ilieTo">
+        <label class="small" for="ilieLanguage">Language code (optional)</label><input class="text-input" id="ilieLanguage" maxlength="12" placeholder="en / fa">
+        <label class="small" for="ilieTopic">Topic (optional)</label><input class="text-input" id="ilieTopic" maxlength="80" placeholder="Technology">
+        <label class="small" for="ilieViews">Minimum known views (optional)</label><input class="text-input" id="ilieViews" type="number" min="0" max="1000000000000000" step="1">
+        <label class="small" for="exPass">Export passphrase (12+ characters)</label>
+        <input class="text-input" id="exPass" type="password" autocomplete="new-password" minlength="12">
+        <label class="small" for="exConfirm">Type <strong>EXPORT</strong> to confirm</label>
+        <input class="text-input" id="exConfirm" autocapitalize="characters">
+        <button class="btn-secondary" type="submit" id="exBtn" disabled>Download encrypted export</button>
+      </form>
+      <div class="admin-form">
+        <label class="small" for="purgeConfirm">Type <strong>PURGE</strong> to enable deletion actions</label>
+        <input class="text-input" id="purgeConfirm" autocapitalize="characters">
+        <div class="admin-actions">
+          <button class="btn-secondary" type="button" id="purgeExpired" disabled>Delete expired records now</button>
+          <button class="btn-ghost danger" type="button" id="purgeUnconsented" disabled>Delete records without current consent</button>
+        </div>
+      </div>
+      <p class="small" id="actionResult" aria-live="polite"></p>
+    </section>
+
+    <section class="card wide">
+      <h2>Feedback Center</h2>
+      <a class="btn-secondary" href="/api/admin/feedback/export" download>Download feedback JSON</a>
+      <div id="feedbackItems"></div>
+    </section>
+    <section class="card wide">
+      <h2>Administrator activity</h2>
+      <ul class="audit" id="auditList"></ul>
+    </section>
+  </div>
+  <footer class="footer"><div class="footer-brand"><span>Designed &amp; Developed by</span><span class="footer-name">SToT open source</span></div></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/static/js/admin.js?v=20261212-34"></script>
+<script src="/static/js/admin_ilie.js?v=20261228-1"></script>
+<script src="/static/js/admin_ilie_cx.js?v=20261228-2"></script>
+</body>
+</html>

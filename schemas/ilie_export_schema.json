@@ -1,0 +1,135 @@
+{
+  "$id": "stot-ilie-admin-export/5.0",
+  "title": "SToT ILIE admin export",
+  "description": "Admin-only export. Two separate streams: authorized_account_analytics (public metrics of Business/Creator accounts obtained through the owner's authorized Meta connection) and research_consent_records (anonymous, consent-based education records). Values that were not provided are null and listed in missing_fields; nothing is estimated.",
+  "type": "object",
+  "required": ["schema_version", "format", "export_id", "generated_at", "status", "filters", "counts", "authorized_account_analytics", "research_consent_records", "analysis", "provenance", "limitations"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string", "enum": ["5.0"]},
+    "format": {"type": "string", "enum": ["stot-ilie-admin-export"]},
+    "export_id": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+    "generated_at": {"type": "string"},
+    "status": {"type": "string", "enum": ["valid"]},
+    "filters": {"type": "object"},
+    "counts": {
+      "type": "object",
+      "required": ["authorized_account_analytics", "research_consent_records", "total"],
+      "properties": {"authorized_account_analytics": {"type": "integer", "minimum": 0}, "research_consent_records": {"type": "integer", "minimum": 0}, "total": {"type": "integer", "minimum": 0}}
+    },
+    "authorized_account_analytics": {"type": "array", "items": {"$ref": "#/$defs/authorized_record"}},
+    "research_consent_records": {"type": "array", "items": {"$ref": "#/$defs/research_record"}},
+    "analysis": {"type": "object", "required": ["method", "authorized", "research", "learning"]},
+    "provenance": {
+      "type": "object",
+      "required": ["backend_version", "config_version", "collected_by", "notes"],
+      "properties": {"backend_version": {"type": "string"}, "config_version": {"type": "string"}, "collected_by": {"type": "string"}, "notes": {"type": "array", "items": {"type": "string"}}}
+    },
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "authorized_record": {
+      "type": "object",
+      "required": ["record_id", "stream", "account", "post", "content", "engagement", "metrics", "ranking", "provenance", "missing_fields"],
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+        "stream": {"type": "string", "enum": ["authorized_account_analytics"]},
+        "account": {
+          "type": "object",
+          "required": ["username", "category", "category_source", "followers_count", "posts_count"],
+          "properties": {
+            "username": {"type": ["string", "null"]},
+            "category": {"type": ["string", "null"], "description": "Profile category as reported by Meta. Meta does not return it through Business Discovery, so it is null and listed as missing."},
+            "category_source": {"type": ["string", "null"]},
+            "followers_count": {"type": ["integer", "null"], "minimum": 0},
+            "posts_count": {"type": ["integer", "null"], "minimum": 0}
+          }
+        },
+        "post": {
+          "type": "object",
+          "required": ["shortcode", "media_type", "published_at", "duration_seconds", "language"],
+          "properties": {
+            "shortcode": {"type": ["string", "null"]},
+            "media_type": {"type": ["string", "null"]},
+            "published_at": {"type": ["string", "null"]},
+            "duration_seconds": {"type": ["number", "null"], "minimum": 0},
+            "language": {"type": ["string", "null"]}
+          }
+        },
+        "content": {
+          "type": "object",
+          "required": ["topics", "keywords", "derived_category", "analysis_method"],
+          "properties": {
+            "topics": {"type": "array", "items": {"type": "string"}},
+            "keywords": {"type": "array", "items": {"type": "string"}},
+            "derived_category": {"type": ["string", "null"]},
+            "analysis_method": {"type": ["string", "null"]}
+          }
+        },
+        "engagement": {
+          "type": "object",
+          "required": ["views", "likes", "comments"],
+          "properties": {
+            "views": {"type": ["integer", "null"], "minimum": 0},
+            "likes": {"type": ["integer", "null"], "minimum": 0},
+            "comments": {"type": ["integer", "null"], "minimum": 0}
+          }
+        },
+        "metrics": {
+          "type": "object",
+          "required": ["engagement_rate", "views_to_followers_ratio", "definitions"],
+          "properties": {
+            "engagement_rate": {"type": ["number", "null"], "minimum": 0, "description": "(likes + comments) / followers; null when likes, comments or followers are not provided."},
+            "views_to_followers_ratio": {"type": ["number", "null"], "minimum": 0, "description": "views / followers; null when either is not provided."},
+            "definitions": {"type": "object"}
+          }
+        },
+        "ranking": {
+          "type": "object",
+          "required": ["comparison_group", "group_size", "virality_percentile", "virality_rank", "performance_tier", "note"],
+          "properties": {
+            "comparison_group": {"type": ["string", "null"]},
+            "group_size": {"type": ["integer", "null"], "minimum": 0},
+            "virality_percentile": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+            "virality_rank": {"type": ["integer", "null"], "minimum": 1},
+            "performance_tier": {"type": ["string", "null"], "enum": ["top", "middle", "low", null]},
+            "note": {"type": ["string", "null"]}
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "required": ["authorization_type", "collected_at", "metadata_provider", "source_job_type"],
+          "properties": {
+            "authorization_type": {"type": "string"},
+            "collected_at": {"type": ["string", "null"]},
+            "metadata_provider": {"type": "string"},
+            "source_job_type": {"type": "string"}
+          }
+        },
+        "missing_fields": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "research_record": {
+      "type": "object",
+      "required": ["record_id", "stream", "collected_date", "language", "duration_band_seconds", "topics", "keywords", "provenance", "not_collected_by_design", "missing_fields"],
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+        "stream": {"type": "string", "enum": ["research_consent_records"]},
+        "collected_date": {"type": ["string", "null"]},
+        "language": {"type": ["string", "null"]},
+        "duration_band_seconds": {"type": ["string", "null"]},
+        "topics": {"type": "array", "items": {"type": "string"}},
+        "keywords": {"type": "array", "items": {"type": "string"}},
+        "provenance": {
+          "type": "object",
+          "required": ["consent_category", "policy_version", "analysis_method"],
+          "properties": {"consent_category": {"type": "string"}, "policy_version": {"type": ["string", "null"]}, "analysis_method": {"type": ["string", "null"]}}
+        },
+        "not_collected_by_design": {"type": "array", "items": {"type": "string"}},
+        "missing_fields": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

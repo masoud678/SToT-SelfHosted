@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Local configuration and secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Runtime data (databases, models, media, backups, logs)
+data/
+research_data/
+backups/
+models/
+*.db
+*.db-wal
+*.db-shm
+*.itbk
+*.itrx
+*.log
+test-results/
+
+# test output written into the project root by the test suite
+/PREVIEW/
+/screenshots/
+/research_data.pre-restore/

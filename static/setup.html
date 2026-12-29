@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Set up SToT</title>
+<link rel="icon" href="/static/icons/v3/favicon-32.png" type="image/png">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div class="main">
+  <header class="topbar"><a class="brand" href="/"><span class="brand-badge"><img src="/static/img/stot-wordmark.png" alt="SToT" class="brand-wordmark" width="128" height="30"></span></a></header>
+  <main class="view">
+    <section class="card verify-card">
+      <h1 class="page-title">Set up your SToT</h1>
+      <p class="essentials">Create the local administrator account. It exists only on this computer; nothing is sent to anyone.</p>
+      <form id="setupForm" novalidate>
+        <label class="input-wrap"><input id="sEmail" type="email" autocomplete="username" autocapitalize="off" placeholder="Administrator email" required></label>
+        <label class="input-wrap"><input id="sPass" type="password" autocomplete="new-password" placeholder="Password (12 or more characters)" required minlength="12"></label>
+        <label class="input-wrap"><input id="sPass2" type="password" autocomplete="new-password" placeholder="Repeat the password" required></label>
+        <label class="input-wrap"><input id="sToken" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="One-time setup token" required></label>
+        <p class="hint">The setup token is in <code>data/SETUP_TOKEN.txt</code> and in the server log (<code>docker compose logs</code>). The start scripts print it for you.</p>
+        <label class="check"><input type="checkbox" id="sTerms"><span>I agree to the <a href="/legal" target="_blank" rel="noopener">Privacy Policy &amp; Terms of Use</a>.</span></label>
+        <p class="hint error" id="sError" hidden></p>
+        <button class="btn-primary" type="submit" id="sBtn" disabled>Create administrator</button>
+      </form>
+    </section>
+  </main>
+</div>
+<script src="/static/js/setup.js"></script>
+</body>
+</html>

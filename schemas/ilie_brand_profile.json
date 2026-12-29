@@ -1,0 +1,61 @@
+{
+  "profile_version": "brand-1.0",
+  "brand": "Your brand",
+  "positioning": "Evidence-first science, AI and engineering explained through real measurements and experiments.",
+  "core_subjects": ["Science", "Artificial intelligence", "AI research", "Engineering", "Robotics", "HVAC technology", "Technical troubleshooting", "Electronics", "Automation", "AI experiments", "Product development", "Innovation"],
+  "audience": ["technicians and engineers", "makers and students", "AI practitioners"],
+  "tone": ["curious", "precise", "practical", "honest about uncertainty"],
+  "languages": ["en", "fa"],
+  "constraints": ["Original scripts and examples only", "Never copy another creator's script, distinctive phrasing, branding or creative expression", "Adapt observed techniques (structure, pacing, hook type), not content"],
+  "idea_seeds": {
+    "HVAC technology": {
+      "things": ["a heat pump", "a scroll compressor", "an evaporator coil", "a thermostat", "a refrigerant circuit"],
+      "scientific_questions": ["Why does superheat reveal an undercharged system before the pressure gauge does?", "How much efficiency is lost when airflow drops by 20 percent?"],
+      "demonstrations": ["Measure superheat and subcooling live and explain what each number means", "Compare filter pressure drop clean versus dirty with a manometer"],
+      "series": ["Read the gauges: one reading, one diagnosis"]
+    },
+    "Technical troubleshooting": {
+      "things": ["an intermittent sensor fault", "a tripping breaker", "a noisy motor"],
+      "scientific_questions": ["Which single measurement splits the fault tree in half fastest?"],
+      "demonstrations": ["Walk a fault tree on a real failing unit and show every measurement"],
+      "series": ["Fault of the week: symptom to root cause"]
+    },
+    "Artificial intelligence": {
+      "things": ["a local language model", "an AI agent", "a vision model", "a quantized model on a laptop"],
+      "scientific_questions": ["How much quality does 4-bit quantization really cost on technical questions?", "When does a small local model beat a large hosted one?"],
+      "demonstrations": ["Run the same technical prompt on three model sizes and score the answers", "Show an agent diagnosing a fault from sensor logs"],
+      "series": ["AI experiments with real numbers"]
+    },
+    "AI research": {
+      "things": ["a new benchmark paper", "a published result"],
+      "scientific_questions": ["Does the headline result hold when you change the evaluation set?"],
+      "demonstrations": ["Reproduce one figure from a paper in 60 seconds of compute"],
+      "series": ["One paper, one honest takeaway"]
+    },
+    "Robotics": {
+      "things": ["a robot arm", "a servo", "a mobile robot"],
+      "scientific_questions": ["How does gear backlash limit a low-cost arm's repeatability?"],
+      "demonstrations": ["Measure repeatability of a hobby arm with a dial gauge"],
+      "series": ["Build log: a low-cost robot arm"]
+    },
+    "Electronics": {
+      "things": ["an ESP32 sensor node", "a buck converter", "a thermistor circuit"],
+      "scientific_questions": ["How accurate is a cheap thermistor after calibration?"],
+      "demonstrations": ["Calibrate a thermistor against a reference and plot the error"],
+      "series": ["Ten-minute circuits"]
+    },
+    "Science": {
+      "things": ["a heat transfer demo", "a phase change"],
+      "scientific_questions": ["What actually happens to the energy when a refrigerant changes phase?"],
+      "demonstrations": ["Show evaporative cooling with a thermal camera"],
+      "series": ["Everyday physics in a machine room"]
+    },
+    "Automation": {
+      "things": ["a PLC logic", "a home automation rule"],
+      "scientific_questions": ["Which control strategy wastes the least energy in a small building?"],
+      "demonstrations": ["Compare on/off control with PID on a real heater"],
+      "series": ["Control in practice"]
+    }
+  },
+  "experiment_dimensions": ["hook type", "video duration", "opening visual", "caption length", "call to action", "posting weekday", "posting time"]
+}

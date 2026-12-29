@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "engine": "ILIE",
+  "organization": "Example organization",
+  "record_id": "SYNTHETIC-TEST-001",
+  "synthetic": true,
+  "platform": "instagram",
+  "source_type": "post",
+  "content_type": "reel",
+  "language": "en",
+  "analysis": {
+    "category": "Technology",
+    "subcategory": "Embedded Systems",
+    "keywords": [
+      "ESP32",
+      "ESP-NOW",
+      "Wi-Fi",
+      "Wireless Communication"
+    ]
+  },
+  "performance": {
+    "model": "whisper-base",
+    "audio_duration_seconds": null,
+    "processing_seconds": null
+  },
+  "duplicate_detection": {
+    "fingerprint": null,
+    "is_duplicate": null
+  },
+  "status": "completed",
+  "error_code": null,
+  "research": {
+    "consent_verified": false,
+    "eligible_for_storage": false
+  }
+}

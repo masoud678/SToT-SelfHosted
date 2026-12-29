@@ -1,0 +1,3855 @@
+{
+ "name": "ilie-seed-train",
+ "version": 2,
+ "description": "Original authored sentences for training the candidate topic models. Isolated from production data. Never mixed with the evaluation set. v2 adds 28 neutral (no-topic) sentences after the first evaluation showed the negative class was under-represented.",
+ "samples": [
+  {
+   "id": "en-0001",
+   "lang": "en",
+   "text": "The new smartphone app uses artificial intelligence to sort your photos.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0002",
+   "lang": "en",
+   "text": "I wrote a Python script that talks to the sensor over Wi-Fi.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0003",
+   "lang": "en",
+   "text": "This microcontroller board has built in wireless and a tiny screen.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0004",
+   "lang": "en",
+   "text": "Software updates keep the device secure and fast.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0005",
+   "lang": "en",
+   "text": "We trained a neural network to recognise handwritten digits.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0006",
+   "lang": "en",
+   "text": "The cloud service stores all your data and syncs every device.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0007",
+   "lang": "en",
+   "text": "My laptop needs a faster processor and more memory for coding.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0008",
+   "lang": "en",
+   "text": "The chatbot answers questions using a large language model.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0009",
+   "lang": "en",
+   "text": "Open source software lets anyone read and improve the code.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0010",
+   "lang": "en",
+   "text": "The speaker connects over Bluetooth to the phone.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0011",
+   "lang": "en",
+   "text": "He built a website with a database and a login system.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0012",
+   "lang": "en",
+   "text": "The microphone array filters out background noise using an algorithm.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0013",
+   "lang": "fa",
+   "text": "این برنامه جدید گوشی از هوش مصنوعی برای مرتب کردن عکس‌ها استفاده می‌کند.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0014",
+   "lang": "fa",
+   "text": "من یک اسکریپت پایتون نوشتم که با سنسور از طریق وای‌فای صحبت می‌کند.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0015",
+   "lang": "fa",
+   "text": "این برد الکترونیکی بلوتوث و یک صفحه نمایش کوچک دارد.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0016",
+   "lang": "fa",
+   "text": "به‌روزرسانی نرم‌افزار دستگاه را امن و سریع نگه می‌دارد.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0017",
+   "lang": "fa",
+   "text": "ما یک شبکه عصبی را برای تشخیص ارقام دست‌نویس آموزش دادیم.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0018",
+   "lang": "fa",
+   "text": "سرویس ابری همه داده‌های شما را ذخیره و بین دستگاه‌ها همگام می‌کند.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0019",
+   "lang": "fa",
+   "text": "لپ‌تاپ من برای برنامه‌نویسی به پردازنده سریع‌تر و حافظه بیشتر نیاز دارد.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0020",
+   "lang": "fa",
+   "text": "این چت‌بات با یک مدل زبانی بزرگ به پرسش‌ها پاسخ می‌دهد.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0021",
+   "lang": "fa",
+   "text": "نرم‌افزار متن‌باز به همه اجازه می‌دهد کد را بخوانند و بهبود دهند.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0022",
+   "lang": "fa",
+   "text": "بلندگو با بلوتوث به گوشی وصل می‌شود.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0023",
+   "lang": "fa",
+   "text": "او یک وب‌سایت با پایگاه داده و سیستم ورود ساخت.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0024",
+   "lang": "fa",
+   "text": "آرایه میکروفون با یک الگوریتم صدای پس‌زمینه را حذف می‌کند.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0025",
+   "lang": "en",
+   "text": "The compressor in the heat pump failed because the refrigerant pressure was too low.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0026",
+   "lang": "en",
+   "text": "We calculated the load on the steel beam before building the frame.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0027",
+   "lang": "en",
+   "text": "The electric motor draws more current when the shaft is blocked.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0028",
+   "lang": "en",
+   "text": "A good engineer checks tolerances before manufacturing the part.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0029",
+   "lang": "en",
+   "text": "The cooling system needs a new condenser and a larger fan.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0030",
+   "lang": "en",
+   "text": "Wiring the control cabinet takes careful planning of every circuit.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0031",
+   "lang": "en",
+   "text": "He designed a gearbox with a ratio of ten to one.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0032",
+   "lang": "en",
+   "text": "The vibration test showed a weak weld on the bracket.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0033",
+   "lang": "en",
+   "text": "Ventilation and air conditioning engineers size the ducts for the airflow.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0034",
+   "lang": "en",
+   "text": "The servo needs a stable power supply to hold its position.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0035",
+   "lang": "en",
+   "text": "Printing the enclosure on a 3D printer saved two weeks of machining.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0036",
+   "lang": "en",
+   "text": "The embedded controller reads the temperature sensor and drives the relay.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0037",
+   "lang": "fa",
+   "text": "کمپرسور پمپ حرارتی خراب شد چون فشار مبرد خیلی پایین بود.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0038",
+   "lang": "fa",
+   "text": "قبل از ساخت اسکلت، بار روی تیر فولادی را محاسبه کردیم.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0039",
+   "lang": "fa",
+   "text": "وقتی شفت قفل شود موتور برقی جریان بیشتری می‌کشد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0040",
+   "lang": "fa",
+   "text": "یک مهندس خوب پیش از ساخت قطعه تلرانس‌ها را بررسی می‌کند.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0041",
+   "lang": "fa",
+   "text": "سیستم خنک‌کننده به کندانسور جدید و فن بزرگ‌تر نیاز دارد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0042",
+   "lang": "fa",
+   "text": "سیم‌کشی تابلو کنترل به برنامه‌ریزی دقیق همه مدارها نیاز دارد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0043",
+   "lang": "fa",
+   "text": "او یک گیربکس با نسبت ده به یک طراحی کرد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0044",
+   "lang": "fa",
+   "text": "آزمایش ارتعاش یک جوش ضعیف روی پایه را نشان داد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0045",
+   "lang": "fa",
+   "text": "مهندسان تهویه مطبوع کانال‌ها را بر اساس جریان هوا انتخاب می‌کنند.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0046",
+   "lang": "fa",
+   "text": "سروو برای حفظ موقعیت به منبع تغذیه پایدار نیاز دارد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0047",
+   "lang": "fa",
+   "text": "چاپ قاب با پرینتر سه بعدی دو هفته ماشین‌کاری را کم کرد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0048",
+   "lang": "fa",
+   "text": "کنترلر امبدد دمای سنسور را می‌خواند و رله را فرمان می‌دهد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0049",
+   "lang": "en",
+   "text": "The robot arm picks up the box and places it on the shelf.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0050",
+   "lang": "en",
+   "text": "Our robotics club is building a walking robot with twelve servos.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0051",
+   "lang": "en",
+   "text": "The autonomous rover uses lidar to avoid obstacles.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0052",
+   "lang": "en",
+   "text": "A mobile robot follows the line on the floor using two sensors.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0053",
+   "lang": "en",
+   "text": "The gripper closes slowly so the robot does not crush the egg.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0054",
+   "lang": "en",
+   "text": "She programmed the humanoid robot to wave and greet visitors.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0055",
+   "lang": "en",
+   "text": "The drone and the ground robot share a map of the warehouse.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0056",
+   "lang": "en",
+   "text": "Inverse kinematics tells each joint how far to rotate.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0057",
+   "lang": "en",
+   "text": "The competition robot lost a point when the arm dropped the cube.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0058",
+   "lang": "en",
+   "text": "Robots in the factory weld the car body without a break.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0059",
+   "lang": "en",
+   "text": "We taught the robot to balance on two wheels.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0060",
+   "lang": "en",
+   "text": "A swarm of small robots can explore a cave together.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0061",
+   "lang": "fa",
+   "text": "بازوی ربات جعبه را برمی‌دارد و روی قفسه می‌گذارد.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0062",
+   "lang": "fa",
+   "text": "باشگاه رباتیک ما یک ربات پیاده‌رو با دوازده سروو می‌سازد.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0063",
+   "lang": "fa",
+   "text": "ربات خودران با لیدار از موانع دوری می‌کند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0064",
+   "lang": "fa",
+   "text": "یک ربات متحرک با دو سنسور خط روی زمین را دنبال می‌کند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0065",
+   "lang": "fa",
+   "text": "گیره به آرامی بسته می‌شود تا ربات تخم‌مرغ را له نکند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0066",
+   "lang": "fa",
+   "text": "او ربات انسان‌نما را برنامه‌ریزی کرد که به بازدیدکنندگان سلام کند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0067",
+   "lang": "fa",
+   "text": "پهپاد و ربات زمینی نقشه انبار را به اشتراک می‌گذارند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0068",
+   "lang": "fa",
+   "text": "سینماتیک معکوس به هر مفصل می‌گوید چقدر بچرخد.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0069",
+   "lang": "fa",
+   "text": "ربات مسابقه وقتی بازو مکعب را انداخت یک امتیاز از دست داد.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0070",
+   "lang": "fa",
+   "text": "ربات‌های کارخانه بدنه خودرو را بدون وقفه جوش می‌دهند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0071",
+   "lang": "fa",
+   "text": "ما به ربات یاد دادیم روی دو چرخ تعادل داشته باشد.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0072",
+   "lang": "fa",
+   "text": "گروهی از ربات‌های کوچک می‌توانند با هم یک غار را بررسی کنند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0073",
+   "lang": "en",
+   "text": "In this lesson we learn how fractions work step by step.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0074",
+   "lang": "en",
+   "text": "The teacher explained the homework and gave a short quiz.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0075",
+   "lang": "en",
+   "text": "Students study better when they practise a little every day.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0076",
+   "lang": "en",
+   "text": "This online course covers grammar, vocabulary and listening.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0077",
+   "lang": "en",
+   "text": "A good tutorial starts with a simple example before the theory.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0078",
+   "lang": "en",
+   "text": "The university offers a scholarship for new students.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0079",
+   "lang": "en",
+   "text": "She is learning to read music at the community school.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0080",
+   "lang": "en",
+   "text": "Our workshop teaches parents how to help children with reading.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0081",
+   "lang": "en",
+   "text": "The exam tests what you learned during the semester.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0082",
+   "lang": "en",
+   "text": "Educators are looking for better ways to keep students motivated.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0083",
+   "lang": "en",
+   "text": "He watched a lecture about the history of the Roman empire.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0084",
+   "lang": "en",
+   "text": "Flashcards help you memorise new words quickly.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0085",
+   "lang": "fa",
+   "text": "در این درس یاد می‌گیریم کسرها چطور کار می‌کنند.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0086",
+   "lang": "fa",
+   "text": "معلم تکلیف را توضیح داد و یک آزمون کوتاه گرفت.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0087",
+   "lang": "fa",
+   "text": "دانش‌آموزان وقتی هر روز کمی تمرین کنند بهتر یاد می‌گیرند.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0088",
+   "lang": "fa",
+   "text": "این دوره آنلاین دستور زبان، واژگان و شنیداری را پوشش می‌دهد.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0089",
+   "lang": "fa",
+   "text": "یک آموزش خوب با یک مثال ساده پیش از نظریه شروع می‌شود.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0090",
+   "lang": "fa",
+   "text": "دانشگاه برای دانشجویان جدید بورسیه می‌دهد.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0091",
+   "lang": "fa",
+   "text": "او در مدرسه محله خواندن نت موسیقی را یاد می‌گیرد.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0092",
+   "lang": "fa",
+   "text": "کارگاه ما به والدین یاد می‌دهد چطور به کودکان در خواندن کمک کنند.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0093",
+   "lang": "fa",
+   "text": "امتحان آنچه را در طول ترم یاد گرفته‌اید می‌سنجد.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0094",
+   "lang": "fa",
+   "text": "مربیان به دنبال راه‌های بهتر برای انگیزه دادن به دانش‌آموزان هستند.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0095",
+   "lang": "fa",
+   "text": "او یک سخنرانی درباره تاریخ امپراتوری روم تماشا کرد.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0096",
+   "lang": "fa",
+   "text": "فلش‌کارت به حفظ سریع واژه‌های جدید کمک می‌کند.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0097",
+   "lang": "en",
+   "text": "Our startup raised funding from two investors this year.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0098",
+   "lang": "en",
+   "text": "A clear marketing plan helps a small shop reach new customers.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0099",
+   "lang": "en",
+   "text": "The company reported strong revenue and growing profit.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0100",
+   "lang": "en",
+   "text": "She negotiated a better price with the supplier.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0101",
+   "lang": "en",
+   "text": "Every business needs a budget and a simple sales forecast.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0102",
+   "lang": "en",
+   "text": "The brand launched a new product with a social media campaign.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0103",
+   "lang": "en",
+   "text": "He manages a team of ten and reports to the board.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0104",
+   "lang": "en",
+   "text": "Customers leave when the service is slow and the price is high.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0105",
+   "lang": "en",
+   "text": "The merger will create the largest retailer in the region.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0106",
+   "lang": "en",
+   "text": "Freelancers should send invoices on time and track expenses.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0107",
+   "lang": "en",
+   "text": "We analysed the market before opening the second store.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0108",
+   "lang": "en",
+   "text": "Good leadership turns a small company into a lasting enterprise.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0109",
+   "lang": "fa",
+   "text": "استارتاپ ما امسال از دو سرمایه‌گذار جذب سرمایه کرد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0110",
+   "lang": "fa",
+   "text": "یک برنامه بازاریابی روشن به مغازه کوچک کمک می‌کند مشتری جدید پیدا کند.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0111",
+   "lang": "fa",
+   "text": "شرکت درآمد قوی و سود رو به رشد گزارش کرد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0112",
+   "lang": "fa",
+   "text": "او با تأمین‌کننده بر سر قیمت بهتر مذاکره کرد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0113",
+   "lang": "fa",
+   "text": "هر کسب‌وکار به بودجه و پیش‌بینی ساده فروش نیاز دارد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0114",
+   "lang": "fa",
+   "text": "این برند محصول جدید را با کمپین شبکه‌های اجتماعی عرضه کرد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0115",
+   "lang": "fa",
+   "text": "او تیم ده نفره را مدیریت می‌کند و به هیئت مدیره گزارش می‌دهد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0116",
+   "lang": "fa",
+   "text": "مشتری‌ها وقتی خدمات کند و قیمت بالاست می‌روند.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0117",
+   "lang": "fa",
+   "text": "ادغام شرکت‌ها بزرگ‌ترین خرده‌فروش منطقه را می‌سازد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0118",
+   "lang": "fa",
+   "text": "فریلنسرها باید فاکتور را به موقع بفرستند و هزینه‌ها را ثبت کنند.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0119",
+   "lang": "fa",
+   "text": "پیش از افتتاح شعبه دوم بازار را تحلیل کردیم.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0120",
+   "lang": "fa",
+   "text": "رهبری خوب یک شرکت کوچک را به بنگاه ماندگار تبدیل می‌کند.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0121",
+   "lang": "en",
+   "text": "We booked a cheap flight and a hotel near the old town.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0122",
+   "lang": "en",
+   "text": "The tour guide showed us the best viewpoints in the city.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0123",
+   "lang": "en",
+   "text": "Our trip to the mountains started with a long train ride.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0124",
+   "lang": "en",
+   "text": "Check the visa rules before you travel abroad.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0125",
+   "lang": "en",
+   "text": "The airport was crowded and our luggage arrived late.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0126",
+   "lang": "en",
+   "text": "She wrote about the beaches and the local markets.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0127",
+   "lang": "en",
+   "text": "Backpackers often stay in hostels to save money.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0128",
+   "lang": "en",
+   "text": "The cruise stops at five islands in ten days.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0129",
+   "lang": "en",
+   "text": "A weekend getaway by the lake is perfect for relaxing.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0130",
+   "lang": "en",
+   "text": "Tourism brings visitors to the village every summer.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0131",
+   "lang": "en",
+   "text": "He collects stamps from every country he visits.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0132",
+   "lang": "en",
+   "text": "The itinerary includes a museum, a castle and a night market.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0133",
+   "lang": "fa",
+   "text": "ما یک بلیت هواپیمای ارزان و یک هتل نزدیک شهر قدیمی رزرو کردیم.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0134",
+   "lang": "fa",
+   "text": "راهنمای تور بهترین چشم‌اندازهای شهر را به ما نشان داد.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0135",
+   "lang": "fa",
+   "text": "سفر ما به کوهستان با یک مسیر طولانی قطار شروع شد.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0136",
+   "lang": "fa",
+   "text": "پیش از سفر به خارج قوانین ویزا را بررسی کنید.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0137",
+   "lang": "fa",
+   "text": "فرودگاه شلوغ بود و چمدان ما دیر رسید.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0138",
+   "lang": "fa",
+   "text": "او درباره ساحل‌ها و بازارهای محلی نوشت.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0139",
+   "lang": "fa",
+   "text": "کوله‌گردها برای صرفه‌جویی اغلب در هاستل می‌مانند.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0140",
+   "lang": "fa",
+   "text": "کشتی تفریحی در ده روز در پنج جزیره توقف می‌کند.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0141",
+   "lang": "fa",
+   "text": "یک آخر هفته کنار دریاچه برای استراحت عالی است.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0142",
+   "lang": "fa",
+   "text": "گردشگری هر تابستان بازدیدکننده به روستا می‌آورد.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0143",
+   "lang": "fa",
+   "text": "او از هر کشوری که می‌رود تمبر جمع می‌کند.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0144",
+   "lang": "fa",
+   "text": "برنامه سفر شامل موزه، قلعه و بازار شبانه است.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0145",
+   "lang": "en",
+   "text": "Chop the onions and fry them slowly in a little oil.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0146",
+   "lang": "en",
+   "text": "This recipe needs flour, eggs, butter and a pinch of salt.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0147",
+   "lang": "en",
+   "text": "Preheat the oven and bake the cake for forty minutes.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0148",
+   "lang": "en",
+   "text": "The chef seasons the soup before serving it.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0149",
+   "lang": "en",
+   "text": "Stir the sauce until it thickens and add fresh herbs.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0150",
+   "lang": "en",
+   "text": "My grandmother taught me how to make dumplings from scratch.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0151",
+   "lang": "en",
+   "text": "Marinate the chicken overnight with garlic and lemon.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0152",
+   "lang": "en",
+   "text": "A sharp knife makes cutting vegetables safer and faster.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0153",
+   "lang": "en",
+   "text": "Boil the pasta, drain it and toss it with olive oil.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0154",
+   "lang": "en",
+   "text": "The kitchen smelled of cinnamon and fresh bread.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0155",
+   "lang": "en",
+   "text": "For breakfast she cooks pancakes with berries and honey.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0156",
+   "lang": "en",
+   "text": "Let the dough rest before rolling it out.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0157",
+   "lang": "fa",
+   "text": "پیاز را خرد کنید و آرام با کمی روغن سرخ کنید.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0158",
+   "lang": "fa",
+   "text": "این دستور پخت آرد، تخم‌مرغ، کره و کمی نمک لازم دارد.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0159",
+   "lang": "fa",
+   "text": "فر را گرم کنید و کیک را چهل دقیقه بپزید.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0160",
+   "lang": "fa",
+   "text": "سرآشپز پیش از سرو سوپ را چاشنی می‌زند.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0161",
+   "lang": "fa",
+   "text": "سس را هم بزنید تا غلیظ شود و سبزی تازه اضافه کنید.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0162",
+   "lang": "fa",
+   "text": "مادربزرگم به من یاد داد دامپلینگ را از اول درست کنم.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0163",
+   "lang": "fa",
+   "text": "مرغ را یک شب با سیر و لیمو مزه‌دار کنید.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0164",
+   "lang": "fa",
+   "text": "چاقوی تیز بریدن سبزی را امن‌تر و سریع‌تر می‌کند.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0165",
+   "lang": "fa",
+   "text": "ماکارونی را بپزید، آبکش کنید و با روغن زیتون مخلوط کنید.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0166",
+   "lang": "fa",
+   "text": "آشپزخانه بوی دارچین و نان تازه می‌داد.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0167",
+   "lang": "fa",
+   "text": "او برای صبحانه پنکیک با توت و عسل درست می‌کند.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0168",
+   "lang": "fa",
+   "text": "قبل از پهن کردن اجازه دهید خمیر استراحت کند.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0169",
+   "lang": "en",
+   "text": "The striker scored twice and the team won the match.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0170",
+   "lang": "en",
+   "text": "She trains every morning for the marathon.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0171",
+   "lang": "en",
+   "text": "The coach changed the lineup before the second half.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0172",
+   "lang": "en",
+   "text": "Our basketball team reached the final for the first time.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0173",
+   "lang": "en",
+   "text": "He served an ace and took the set in the tennis tournament.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0174",
+   "lang": "en",
+   "text": "The goalkeeper saved a penalty in the last minute.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0175",
+   "lang": "en",
+   "text": "Swimmers dive in at the sound of the whistle.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0176",
+   "lang": "en",
+   "text": "The league table shows three teams with equal points.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0177",
+   "lang": "en",
+   "text": "Fans filled the stadium to watch the derby.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0178",
+   "lang": "en",
+   "text": "A good warm up prevents injuries before the race.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0179",
+   "lang": "en",
+   "text": "The cyclist attacked on the final climb and won the stage.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0180",
+   "lang": "en",
+   "text": "Volleyball players need strong legs and quick reactions.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0181",
+   "lang": "fa",
+   "text": "مهاجم دو گل زد و تیم بازی را برد.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0182",
+   "lang": "fa",
+   "text": "او هر صبح برای دوی ماراتن تمرین می‌کند.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0183",
+   "lang": "fa",
+   "text": "مربی پیش از نیمه دوم ترکیب تیم را عوض کرد.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0184",
+   "lang": "fa",
+   "text": "تیم بسکتبال ما برای اولین بار به فینال رسید.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0185",
+   "lang": "fa",
+   "text": "او یک سرویس بی‌پاسخ زد و ست را در تورنمنت تنیس برد.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0186",
+   "lang": "fa",
+   "text": "دروازه‌بان در دقیقه آخر یک پنالتی را گرفت.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0187",
+   "lang": "fa",
+   "text": "شناگران با صدای سوت به آب می‌پرند.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0188",
+   "lang": "fa",
+   "text": "جدول لیگ سه تیم با امتیاز برابر را نشان می‌دهد.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0189",
+   "lang": "fa",
+   "text": "هواداران ورزشگاه را برای تماشای دربی پر کردند.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0190",
+   "lang": "fa",
+   "text": "گرم کردن خوب پیش از مسابقه از مصدومیت جلوگیری می‌کند.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0191",
+   "lang": "fa",
+   "text": "دوچرخه‌سوار در سربالایی آخر حمله کرد و مرحله را برد.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0192",
+   "lang": "fa",
+   "text": "بازیکنان والیبال به پاهای قوی و واکنش سریع نیاز دارند.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0193",
+   "lang": "en",
+   "text": "I woke up late and had a coffee.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0194",
+   "lang": "en",
+   "text": "The weather is warm and the street is quiet.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0195",
+   "lang": "en",
+   "text": "Thanks for watching and see you next time.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0196",
+   "lang": "en",
+   "text": "We talked about the old neighbourhood for hours.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0197",
+   "lang": "en",
+   "text": "She painted the fence green on Sunday.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0198",
+   "lang": "en",
+   "text": "My cat sleeps on the sofa all afternoon.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0199",
+   "lang": "en",
+   "text": "The concert was loud but the music was beautiful.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0200",
+   "lang": "en",
+   "text": "He forgot his keys again this morning.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0201",
+   "lang": "en",
+   "text": "They planted roses along the garden path.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0202",
+   "lang": "en",
+   "text": "The river was calm and the sky was clear.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0203",
+   "lang": "fa",
+   "text": "امروز دیر از خواب بیدار شدم و قهوه خوردم.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0204",
+   "lang": "fa",
+   "text": "هوا گرم است و خیابان ساکت است.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0205",
+   "lang": "fa",
+   "text": "ممنون که تماشا کردید و تا دفعه بعد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0206",
+   "lang": "fa",
+   "text": "ساعت‌ها درباره محله قدیمی حرف زدیم.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0207",
+   "lang": "fa",
+   "text": "او یکشنبه نرده را سبز رنگ کرد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0208",
+   "lang": "fa",
+   "text": "گربه من تمام بعدازظهر روی مبل می‌خوابد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0209",
+   "lang": "fa",
+   "text": "کنسرت پر سر و صدا بود اما موسیقی زیبا بود.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0210",
+   "lang": "fa",
+   "text": "او امروز صبح دوباره کلیدهایش را فراموش کرد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0211",
+   "lang": "fa",
+   "text": "آن‌ها کنار مسیر باغ گل رز کاشتند.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0212",
+   "lang": "fa",
+   "text": "رودخانه آرام بود و آسمان صاف.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0213",
+   "lang": "en",
+   "text": "The robot arm runs Python code on a small embedded board.",
+   "topics": [
+    "Robotics",
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0214",
+   "lang": "en",
+   "text": "She teaches a cooking lesson to students every Friday.",
+   "topics": [
+    "Education",
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0215",
+   "lang": "en",
+   "text": "The startup sells sports equipment to tourists.",
+   "topics": [
+    "Business",
+    "Sports",
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0216",
+   "lang": "fa",
+   "text": "این ربات با کد پایتون روی یک برد کوچک اجرا می‌شود.",
+   "topics": [
+    "Robotics",
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0217",
+   "lang": "fa",
+   "text": "او هر جمعه به دانش‌آموزان درس آشپزی می‌دهد.",
+   "topics": [
+    "Education",
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0218",
+   "lang": "fa",
+   "text": "استارتاپ تجهیزات ورزشی به گردشگران می‌فروشد.",
+   "topics": [
+    "Business",
+    "Sports",
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0219",
+   "lang": "en",
+   "text": "He walked the dog along the river before breakfast.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0220",
+   "lang": "en",
+   "text": "The neighbours are painting their front door blue.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0221",
+   "lang": "en",
+   "text": "We watched the sunset from the roof.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0222",
+   "lang": "en",
+   "text": "Her grandmother knits scarves every winter.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0223",
+   "lang": "en",
+   "text": "The bus was late again today.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0224",
+   "lang": "en",
+   "text": "They talked about their childhood summers.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0225",
+   "lang": "en",
+   "text": "A small bird built a nest in the old tree.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0226",
+   "lang": "en",
+   "text": "He read the letter twice and smiled.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0227",
+   "lang": "en",
+   "text": "The shop on the corner sells fresh flowers.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0228",
+   "lang": "en",
+   "text": "It rained all night and the garden smells fresh.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0229",
+   "lang": "en",
+   "text": "My brother plays the guitar in the evening.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0230",
+   "lang": "en",
+   "text": "She remembered the song from her school days.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0231",
+   "lang": "en",
+   "text": "The old clock in the hall stopped at noon.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "en-0232",
+   "lang": "en",
+   "text": "Snow covered the roofs of the village.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0233",
+   "lang": "fa",
+   "text": "او پیش از صبحانه سگ را کنار رودخانه گردش داد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0234",
+   "lang": "fa",
+   "text": "همسایه‌ها در خانه را آبی رنگ می‌کنند.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0235",
+   "lang": "fa",
+   "text": "غروب خورشید را از پشت‌بام تماشا کردیم.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0236",
+   "lang": "fa",
+   "text": "مادربزرگش هر زمستان شال می‌بافد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0237",
+   "lang": "fa",
+   "text": "اتوبوس امروز دوباره دیر آمد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0238",
+   "lang": "fa",
+   "text": "درباره تابستان‌های کودکی‌شان صحبت کردند.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0239",
+   "lang": "fa",
+   "text": "یک پرنده کوچک روی درخت کهن لانه ساخت.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0240",
+   "lang": "fa",
+   "text": "او نامه را دو بار خواند و لبخند زد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0241",
+   "lang": "fa",
+   "text": "مغازه گوشه خیابان گل تازه می‌فروشد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0242",
+   "lang": "fa",
+   "text": "تمام شب باران آمد و باغ بوی تازگی می‌دهد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0243",
+   "lang": "fa",
+   "text": "برادرم عصرها گیتار می‌زند.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0244",
+   "lang": "fa",
+   "text": "آهنگ روزهای مدرسه‌اش را به یاد آورد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0245",
+   "lang": "fa",
+   "text": "ساعت قدیمی راهرو ظهر ایستاد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "fa-0246",
+   "lang": "fa",
+   "text": "برف بام‌های روستا را پوشاند.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  }
+ ]
+}

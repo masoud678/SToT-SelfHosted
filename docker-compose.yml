@@ -1,0 +1,45 @@
+# SToT self-hosted. Start:  docker compose up -d --build     Stop:  docker compose down
+# Open http://localhost:8000 (first run: the /setup page asks for the one-time token printed by `docker compose logs app`).
+#
+# - published on 127.0.0.1 only (this computer). To reach it from a phone on your Wi-Fi or from the internet, read docs/MOBILE_AND_HTTPS.md first.
+# - all data lives in named Docker volumes: database, models, research store. `docker compose down` keeps them; `down -v` DELETES them.
+name: stot
+
+services:
+  app:
+    build: .
+    image: stot-selfhosted:1.0.0
+    container_name: stot
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      SELFHOSTED: "true"
+      DATA_DIR: /app/data
+      RESEARCH_DATA_DIR: /app/research_data
+      MODELS_DIR: /app/models
+    ports:
+      - "${STOT_BIND:-127.0.0.1}:${PORT:-8000}:8000"
+    volumes:
+      - stot_data:/app/data
+      - stot_research:/app/research_data
+      - stot_models:/app/models
+      - stot_backups:/backups
+    read_only: true
+    tmpfs:
+      - /tmp:size=1g,mode=1777
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    mem_limit: ${STOT_MEM_LIMIT:-4g}
+    pids_limit: 256
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+volumes:
+  stot_data:
+  stot_research:
+  stot_models:
+  stot_backups:

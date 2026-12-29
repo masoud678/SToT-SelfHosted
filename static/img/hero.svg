@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 130">
+  <defs>
+    <radialGradient id="ig" cx="0.3" cy="1.05" r="1.25">
+      <stop offset="0" stop-color="#fdd56a"/>
+      <stop offset="0.25" stop-color="#fb8a3c"/>
+      <stop offset="0.55" stop-color="#e5306f"/>
+      <stop offset="0.8" stop-color="#b52eb8"/>
+      <stop offset="1" stop-color="#6a4bdc"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d6be8"/>
+      <stop offset="0.55" stop-color="#c48ee6"/>
+      <stop offset="1" stop-color="#f5b6cf"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a4fc4"/>
+      <stop offset="1" stop-color="#2f2d7d"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d8dff"/>
+      <stop offset="1" stop-color="#1463f3"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#1b3a8a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Instagram badge -->
+  <g transform="translate(18 14) rotate(-8 30 30)" filter="url(#sh)">
+    <rect width="60" height="60" rx="16" fill="url(#ig)"/>
+    <rect x="13" y="13" width="34" height="34" rx="10" fill="none" stroke="#fff" stroke-width="4.5"/>
+    <circle cx="30" cy="30" r="8.5" fill="none" stroke="#fff" stroke-width="4.5"/>
+    <circle cx="41.5" cy="18.5" r="2.8" fill="#fff"/>
+  </g>
+
+  <!-- Video card -->
+  <g transform="translate(70 28) rotate(-4 60 38)" filter="url(#sh)">
+    <rect width="122" height="80" rx="10" fill="url(#sky)"/>
+    <circle cx="88" cy="24" r="9" fill="#ffe3ef" opacity="0.85"/>
+    <path d="M0 60 L28 38 L52 56 L78 34 L122 62 V70 a10 10 0 0 1 -10 10 H10 a10 10 0 0 1 -10 -10z" fill="url(#hill)"/>
+    <path d="M52 27 v26 l22 -13z" fill="#fff"/>
+  </g>
+
+  <!-- Waveform pill -->
+  <g transform="translate(136 86)" filter="url(#sh)">
+    <rect width="78" height="30" rx="9" fill="url(#pill)"/>
+    <g stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+      <path d="M11 13.5v3M16 11v8M21 8v14M26 11.5v7M31 9v12M36 6.5v17M41 9.5v11M46 12v6M51 8.5v13M56 11v8M61 13v4M66 12v6"/>
+    </g>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M220 66 C232 58 244 58 256 63" fill="none" stroke="#1d6cf5" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M250 56 L258 64 L248 69" fill="none" stroke="#1d6cf5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- TXT document -->
+  <g transform="translate(266 18) rotate(7 34 42)" filter="url(#sh)">
+    <rect width="66" height="86" rx="9" fill="#ffffff"/>
+    <rect width="66" height="86" rx="9" fill="none" stroke="#e3e9f5"/>
+    <text x="33" y="33" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif"
+          font-size="20" font-weight="700" fill="#24324f" letter-spacing="1">TXT</text>
+    <g stroke="#c9d3e6" stroke-width="3.4" stroke-linecap="round">
+      <path d="M13 48h40M13 58h40M13 68h28"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#00071a">
+<meta name="format-detection" content="telephone=no">
+<title>SToT</title>
+<link rel="icon" href="/static/icons/v3/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/static/icons/v3/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="shortcut icon" href="/static/icons/v3/favicon.ico">
+<link rel="apple-touch-icon" href="/static/icons/v3/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/static/icons/v3/apple-touch-icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/static/icons/v3/apple-touch-icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/icons/v3/apple-touch-icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SToT">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="/static/css/app.css?v=20261219-fix4">
+</head>
+<body>
+<div class="shell">
+
+  <!-- Desktop sidebar (hidden on phones) -->
+  <aside class="sidebar" aria-label="Main">
+    <a class="brand" href="#home"><span class="brand-badge"><img src="/static/img/stot-wordmark.png" alt="SToT" class="brand-wordmark" width="128" height="30"></span></a>
+    <nav class="side-nav">
+      <a href="#home" data-nav="home"><svg class="ic"><use href="/static/img/icons.svg#home"/></svg>Home</a>
+      <a href="#history" data-nav="history"><svg class="ic"><use href="/static/img/icons.svg#clock"/></svg>History</a>
+      <a href="#settings" data-nav="settings"><svg class="ic"><use href="/static/img/icons.svg#gear"/></svg>Settings</a>
+      <a href="#about" data-nav="about"><svg class="ic"><use href="/static/img/icons.svg#info"/></svg>About</a>
+    </nav>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <a class="brand" href="#home"><span class="brand-badge"><img src="/static/img/stot-wordmark.png" alt="SToT" class="brand-wordmark" width="128" height="30"></span></a>
+      <div class="topbar-actions"><button type="button" class="share-app" id="shareAppBtn" aria-label="Share app"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M7 10H4v11h16V10h-3"/></svg><span>Share</span></button><button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <svg class="ic ic-lg"><use href="/static/img/icons.svg#menu"/></svg>
+      </button></div>
+    </header>
+
+    <!-- ============================== HOME -->
+    <main id="view-home" class="view" data-view="home">
+      <div class="platform-tabs" id="platformTabs" role="tablist" aria-label="Platform">
+        <button type="button" role="tab" class="ptab is-active" id="ptab-instagram" data-platform="instagram" aria-selected="true"><svg class="ic"><use href="/static/img/icons.svg#instagram"/></svg>Instagram</button>
+        <button type="button" role="tab" class="ptab" id="ptab-youtube" data-platform="youtube" aria-selected="false"><svg class="ic"><use href="/static/img/icons.svg#youtube"/></svg>YouTube</button>
+      </div>
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Transcribe Instagram Videos</h1>
+        </div>
+        <img class="hero-art" src="/static/img/hero.svg" alt="" width="320" height="120">
+      </section>
+
+      <section class="card form-card" id="formCard" data-platform="instagram">
+        <div class="tabs ig-only" role="tablist" aria-label="Input method">
+          <button role="tab" class="tab is-active" id="tab-link" aria-selected="true" aria-controls="panel-link" data-mode="link">
+            <svg class="ic"><use href="/static/img/icons.svg#instagram"/></svg>Instagram Link
+          </button>
+          <button role="tab" class="tab" id="tab-upload" aria-selected="false" aria-controls="panel-upload" data-mode="upload">
+            <svg class="ic"><use href="/static/img/icons.svg#upload"/></svg>Upload Video
+          </button>
+        </div>
+
+        <div id="panel-link" class="ig-only" role="tabpanel" aria-labelledby="tab-link">
+          <label class="input-wrap" for="urlInput">
+            <svg class="ic ic-muted"><use href="/static/img/icons.svg#link"/></svg>
+            <input id="urlInput" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+                   placeholder="Paste Instagram profile, reel, or post link" aria-describedby="linkHint linkCaution">
+          </label>
+          <p id="linkHint" class="hint" aria-live="polite"></p>
+          <!-- Optional Instagram connection: the button is always visible -->
+          <div class="ig-connect" id="igConnect">
+            <button class="btn-chip" type="button" id="igConnectBtn"><svg class="ic"><use href="/static/img/icons.svg#instagram"/></svg>Connect Instagram</button>
+            <p class="hint error" id="igUnavailable" role="status" aria-live="polite" hidden>Instagram connection is temporarily unavailable.</p>
+            <div id="igConnected" class="ig-row" hidden>
+              <span class="small" id="igUser"></span>
+              <button class="btn-ghost danger" type="button" id="igDisconnect">Disconnect</button>
+              <div class="select-wrap" id="igAccountWrap" hidden>
+                <select id="igAccount" aria-label="Instagram account"></select>
+                <svg class="ic chev"><use href="/static/img/icons.svg#chevron-down"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-upload" class="ig-only" role="tabpanel" aria-labelledby="tab-upload" hidden>
+          <label class="drop" for="fileInput">
+            <svg class="ic ic-lg"><use href="/static/img/icons.svg#upload"/></svg>
+            <span class="drop-title" id="fileName">Choose a video</span>
+            <span class="drop-sub" id="fileLimits">MP4, MOV, WEBM · up to 50 MB · 10 min</span>
+            <input id="fileInput" type="file" accept="video/*,.mp4,.mov,.m4v,.webm">
+          </label>
+          <p class="caution"><svg class="ic ic-sm"><use href="/static/img/icons.svg#shield"/></svg>
+            <span>Only upload videos you own or have permission to transcribe.</span></p>
+        </div>
+
+
+        <div id="panel-youtube" class="yt-only" hidden>
+          <label class="input-wrap" for="ytInput">
+            <svg class="ic ic-muted"><use href="/static/img/icons.svg#link"/></svg>
+            <input id="ytInput" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+                   placeholder="Paste a YouTube video link" aria-describedby="ytHint">
+          </label>
+          <p id="ytHint" class="hint" aria-live="polite">One video at a time · Under 10 min · Free</p>
+          <p id="ytNotice" class="hint warning" hidden></p>
+          <button type="button" class="link-btn" id="ytUploadAlt" hidden>Have the video file? Upload it instead</button>
+          <div id="ytBatch" hidden>
+            <div class="field">
+              <label id="ytSizeLabel">Videos</label>
+              <input id="ytSize" type="hidden" value="10">
+              <div class="chips" id="ytChips" role="group" aria-labelledby="ytSizeLabel"></div>
+            </div>
+            <div class="toggle-line"><span>I have permission for this channel</span>
+              <label class="switch"><input type="checkbox" id="ytRights" aria-label="I have permission for this channel"><span></span></label></div>
+          </div>
+        </div>
+
+        <div class="fields">
+          <div class="field ig-only" id="maxVideosField" hidden>
+            <label for="maxVideos">Latest videos</label>
+            <div class="stepper">
+              <button type="button" id="mvMinus" aria-label="Fewer videos">&minus;</button>
+              <span class="num"><input id="maxVideos" type="number" inputmode="numeric" min="1" max="50" step="1" value="5"><img class="gem" id="mvGem" src="/static/img/diamond-gold.svg" alt="Premium" width="15" height="15" hidden></span>
+              <button type="button" id="mvPlus" aria-label="More videos">+</button>
+            </div>
+          </div>
+          <div class="field" id="languageField">
+            <label for="language">Language</label>
+            <div class="select-wrap has-icon">
+              <svg class="ic lead"><use href="/static/img/icons.svg#globe"/></svg>
+              <select id="language"><option value="auto">Auto-detect</option></select>
+              <svg class="ic chev"><use href="/static/img/icons.svg#chevron-down"/></svg>
+            </div>
+          </div>
+          <div class="field field-wide">
+            <span class="label" id="modelLabel">Model</span>
+            <div class="model-select" id="modelSelect">
+              <button type="button" class="model-btn" id="modelBtn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="modelLabel modelBtn">
+                <svg class="ic ic-wave"><use href="/static/img/icons.svg#wave"/></svg>
+                <span id="modelBtnText">Standard — Whisper Base</span>
+                <svg class="ic chev"><use href="/static/img/icons.svg#chevron-down"/></svg>
+              </button>
+              <ul class="model-list" id="modelList" role="listbox" aria-labelledby="modelLabel" hidden></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="toggle-line ig-only" id="mp3Row"><span>Include MP3 audio</span>
+          <label class="switch"><input type="checkbox" id="mediaRights" aria-label="Include MP3 audio"><span></span></label></div>
+        <p class="hint ig-only" id="mp3Notice" hidden>Ticking this confirms you have permission to download this media. Kept for 24 hours.</p>
+        <label class="media-rights ig-only" id="ilieRightsRow" hidden><input type="checkbox" id="ilieRights"><span>I have permission to contribute this content to research.</span></label>
+        <button class="btn-primary" id="startBtn" type="button">
+          <svg class="ic"><use href="/static/img/icons.svg#play"/></svg>Start Transcription
+        </button>
+
+        <!-- Real progress (shown while a job exists) -->
+        <div class="progress" id="progress" hidden aria-live="polite">
+          <div class="progress-head">
+            <span class="progress-title" id="progressTitle">Queued</span>
+            <span class="progress-pct" id="progressPct"></span>
+          </div>
+          <div class="bar" id="bar" role="progressbar" aria-labelledby="progressTitle"><div class="bar-fill" id="barFill"></div></div>
+          <ol class="stages" id="stages">
+            <li data-stage="Retrieving media">Retrieve</li>
+            <li data-stage="Extracting audio">Extract</li>
+            <li data-stage="Transcribing">Transcribe</li>
+            <li data-stage="Preparing TXT">TXT</li>
+            <li data-stage="Completed">Done</li>
+          </ol>
+          <div class="progress-foot">
+            <span class="progress-msg" id="progressMsg"></span>
+            <button type="button" class="btn-ghost danger" id="cancelBtn">Cancel</button>
+          </div>
+        </div>
+
+        <p class="quota" id="quotaLine"></p>
+      </section>
+
+      <!-- Results of the latest job -->
+      <section class="card results" id="results" hidden>
+        <div class="card-head">
+          <h2 class="sr-only">Transcripts</h2>
+          <a class="btn-chip" id="downloadAll" download>
+            <svg class="ic"><use href="/static/img/icons.svg#download"/></svg>Download All TXT
+          </a>
+        </div>
+        <ul class="result-list" id="resultList"></ul>
+      </section>
+
+      <!-- Posts found through Business Discovery when Instagram shares links but not the media files -->
+      <section class="card results" id="linksPanel" hidden>
+        <div class="card-head">
+          <h2 id="linksTitle"></h2>
+        </div>
+        <p class="item-sub" id="linksMeta"></p>
+        <p class="hint" id="linksMsg"></p>
+        <ul class="result-list" id="linksList"></ul>
+      </section>
+
+      <section class="card recent" id="recent">
+        <a class="card-head link-head" href="#history">
+          <h2>Recent Transcriptions</h2>
+          <svg class="ic"><use href="/static/img/icons.svg#chevron-right"/></svg>
+        </a>
+        <ul class="recent-list" id="recentList"></ul>
+      </section>
+    </main>
+
+    <!-- ============================== HISTORY -->
+    <main id="view-history" class="view" data-view="history" hidden>
+      <h1 class="page-title">History</h1>
+      <label class="input-wrap search">
+        <svg class="ic ic-muted"><use href="/static/img/icons.svg#search"/></svg>
+        <input id="historySearch" type="search" placeholder="Search history…" aria-label="Search history">
+      </label>
+      <ul class="recent-list card" id="historyList"></ul>
+    </main>
+
+    <!-- ============================== SETTINGS -->
+    <main id="view-settings" class="view" data-view="settings" hidden>
+      <h1 class="page-title">Settings</h1>
+      <div id="settingsSignedOut" class="card" hidden>
+        <p>Sign in to manage your account.</p>
+        <button class="btn-primary" type="button" data-action="signin">Sign in</button>
+      </div>
+      <div id="settingsSignedIn" hidden>
+        <section class="card setting-group">
+          <h2>Account</h2>
+          <dl class="kv">
+            <dt>Email</dt><dd id="acctEmail"></dd>
+            <dt>Member since</dt><dd id="acctCreated"></dd>
+            <dt>Terms accepted</dt><dd id="acctTerms"></dd>
+          </dl>
+        </section>
+        <section class="card setting-group">
+          <h2>Today's usage</h2>
+          <p id="usageDetail" class="muted"></p>
+        </section>
+        <section class="card setting-group">
+          <h2>Privacy</h2>
+          <div class="toggle-row">
+            <div>
+              <p class="toggle-title">Share anonymous performance data</p>
+              <p class="muted small">Never includes transcripts, links, media or your email. <a href="/legal?doc=telemetry" target="_blank" rel="noopener">Learn More</a></p>
+            </div>
+            <label class="switch"><input type="checkbox" id="telemetryToggle" aria-label="Share anonymous performance data"><span></span></label>
+          </div>
+          <div class="toggle-row is-disabled" id="researchOffRow">
+            <div>
+              <p class="toggle-title">Contribute to research <span class="pill">Not available</span></p>
+              <p class="muted small">Not offered yet.</p>
+            </div>
+            <label class="switch"><input type="checkbox" disabled aria-label="Contribute to research (not available)"><span></span></label>
+          </div>
+        </section>
+        <section class="card setting-group" id="researchSection" hidden>
+          <h2>Research Participation</h2>
+          <p class="small" id="researchStatus"></p>
+          <p class="muted small" id="researchCatsSummary"></p>
+          <div class="research-settings-actions">
+            <button class="btn-secondary" type="button" id="researchManage">Choose data to share</button>
+            <button class="btn-secondary" type="button" id="researchWithdraw" hidden>Withdraw consent</button>
+            <button class="btn-ghost danger" type="button" id="researchDelete" hidden>Delete my research contributions</button>
+          </div>
+          <p class="small"><a href="/static/education-research-policy.html" target="_blank" rel="noopener">Research &amp; Data Policy</a></p>
+        </section>
+        <section class="card setting-group">
+          <h2>Legal</h2>
+          <ul class="link-list">
+            <li><a href="/legal" target="_blank" rel="noopener">Privacy Policy &amp; Terms of Use</a></li>
+            <li><a href="/legal?doc=aup" target="_blank" rel="noopener">Acceptable Use Policy</a></li>
+            <li><a href="/legal?doc=copyright" target="_blank" rel="noopener">Copyright and Content Rights</a></li>
+            <li><a href="/legal?doc=retention" target="_blank" rel="noopener">Data Retention and Deletion</a></li>
+            <li><a href="/legal?doc=telemetry" target="_blank" rel="noopener">Optional Telemetry Consent</a></li>
+          </ul>
+        </section>
+        <section class="card setting-group">
+          <button class="btn-secondary" type="button" id="logoutBtn">Sign out</button>
+          <details class="danger-zone">
+            <summary>Delete account</summary>
+            <p class="small">This permanently deletes your account, transcripts, history and consent records, and cancels any job in progress. It cannot be undone.</p>
+            <label class="small" for="deleteConfirm">Type <strong>DELETE</strong> to confirm</label>
+            <input id="deleteConfirm" class="text-input" autocomplete="off" autocapitalize="characters">
+            <button class="btn-danger" type="button" id="deleteBtn" disabled>Delete my account</button>
+          </details>
+        </section>
+      </div>
+    </main>
+
+    <!-- ============================== ABOUT -->
+    <main id="view-about" class="view" data-view="about" hidden>
+      <h1 class="page-title">About</h1>
+      <section class="card prose">
+        <p>SToT turns Instagram speech into text in the original language. No summaries, no translation.</p>
+        <h2>Models</h2>
+        <ul id="aboutModels" class="model-table"></ul>
+        <p class="small muted">Accuracy depends on audio quality, language and accent.</p>
+        <h2>Limits</h2>
+        <p id="aboutLimits" class="small"></p>
+        <p class="small"><a href="/legal" target="_blank" rel="noopener">Privacy Policy &amp; Terms of Use</a> · <a href="/legal?doc=aup" target="_blank" rel="noopener">Acceptable Use</a> · <a href="/legal?doc=copyright" target="_blank" rel="noopener">Copyright</a></p>
+        <p class="small muted">Version <span id="appVersion"></span> · Build <span id="appBuild"></span></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <span>Designed &amp; Developed by</span>
+        <a href="#about" class="footer-name">SToT open source</a>
+      </div>
+      <a href="#about" class="icon-btn" aria-label="About SToT"><svg class="ic ic-lg"><use href="/static/img/icons.svg#info"/></svg></a>
+    </footer>
+  </div>
+</div>
+
+<!-- Mobile drawer -->
+<div class="scrim" id="scrim" hidden></div>
+<nav class="drawer" id="drawer" aria-label="Menu" hidden>
+  <div class="drawer-head">
+    <span class="brand"><span class="brand-badge"><img src="/static/img/stot-wordmark.png" alt="SToT" class="brand-wordmark" width="128" height="30"></span></span>
+    <button class="icon-btn" id="drawerClose" aria-label="Close menu"><svg class="ic ic-lg"><use href="/static/img/icons.svg#close"/></svg></button>
+  </div>
+  <a href="#home" data-nav="home"><svg class="ic"><use href="/static/img/icons.svg#home"/></svg>Home</a>
+  <a href="#history" data-nav="history"><svg class="ic"><use href="/static/img/icons.svg#clock"/></svg>History</a>
+  <a href="#settings" data-nav="settings"><svg class="ic"><use href="/static/img/icons.svg#gear"/></svg>Settings</a>
+  <a href="#about" data-nav="about"><svg class="ic"><use href="/static/img/icons.svg#info"/></svg>About</a>
+  <a href="#feedback" id="feedbackNav"><svg class="ic"><use href="/static/img/icons.svg#info"/></svg>Feedback &amp; Suggestions</a>
+  <div class="drawer-account" id="drawerAccount"></div>
+</nav>
+
+<div class="sheet-backdrop" id="feedbackSheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+    <button class="icon-btn sheet-close" data-close aria-label="Close"><svg class="ic ic-lg"><use href="/static/img/icons.svg#close"/></svg></button>
+    <h2 id="feedbackTitle">Feedback &amp; Suggestions</h2>
+    <form id="feedbackForm">
+      <label for="feedbackName">Name (optional)</label>
+      <input type="text" class="text-input" id="feedbackName" maxlength="80" autocomplete="name">
+      <label for="feedbackCategory">Category</label>
+      <select id="feedbackCategory" class="text-input"><option>Feature suggestion</option><option>Report a problem</option><option>Transcription quality</option><option>General feedback</option></select>
+      <label for="feedbackMessage">Message</label>
+      <textarea id="feedbackMessage" class="text-input" rows="5" minlength="5" maxlength="2000" required placeholder="Your feedback"></textarea>
+      <p class="small muted">No passwords or private transcripts please. Kept up to 365 days.</p>
+      <label class="check"><input type="checkbox" id="feedbackContact"><span>You may contact me about this.</span></label>
+      <button class="btn-primary" type="submit" id="feedbackSend">Send Feedback</button>
+    </form>
+  </div>
+</div>
+<!-- Sign-in / onboarding sheet -->
+<div class="sheet-backdrop" id="authSheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="icon-btn sheet-close" data-close aria-label="Close"><svg class="ic ic-lg"><use href="/static/img/icons.svg#close"/></svg></button>
+    <div id="authForm">
+      <img src="/static/img/stot-logo.png" alt="SToT" class="sheet-logo" width="220" height="73">
+      <h2 id="authTitle">Sign in to SToT</h2>
+      <p class="essentials" id="essentials">
+        To transcribe, we process the link or video you provide, extract its audio temporarily, and keep the text transcript in your account for 30 days.
+        Temporary source media is deleted after processing. Requested MP3 downloads are retained for up to 24 hours. We never sell your data, and we never use it for research or AI training without your separate permission.
+      </p>
+
+      <label class="check">
+        <input type="checkbox" id="acceptTerms">
+        <span>I agree to the <a href="/legal" target="_blank" rel="noopener">Privacy Policy &amp; Terms of Use</a>.</span>
+      </label>
+      <label class="check optional">
+        <input type="checkbox" id="optTelemetry">
+        <span>Help improve SToT by sharing anonymous performance data. (Optional) <a href="/legal?doc=telemetry" target="_blank" rel="noopener">Learn More</a></span>
+      </label>
+      <p class="hint" id="termsHint" hidden>Accept the Privacy Policy &amp; Terms of Use to continue.</p>
+
+      <form id="localForm" novalidate hidden>
+        <label class="input-wrap" for="localEmail"><input id="localEmail" type="email" inputmode="email" autocomplete="username" autocapitalize="off" placeholder="Email" required></label>
+        <label class="input-wrap" for="localPass"><input id="localPass" type="password" autocomplete="current-password" placeholder="Password" required></label>
+        <button class="btn-primary" type="submit" id="localBtn">Sign in</button>
+        <p class="hint">This SToT runs on your own computer. Forgot the password? Run <code>python tools/stot_admin.py set-password you@example.com</code> (see docs/TROUBLESHOOTING.md).</p>
+      </form>
+      <div id="remoteAuth">
+      <button class="btn-google" type="button" id="googleBtn">
+        <img src="/static/img/google-g.svg" alt="" width="18" height="18">Continue with Google
+      </button>
+      <p class="hint" id="googleHint" hidden>Google sign-in is not configured on this server yet.</p>
+
+      <div class="or"><span>or</span></div>
+
+      <form id="emailForm" novalidate>
+        <label class="input-wrap" for="emailInput">
+          <svg class="ic ic-muted"><use href="/static/img/icons.svg#mail"/></svg>
+          <input id="emailInput" type="email" inputmode="email" autocomplete="email" autocapitalize="off" placeholder="you@example.com" required>
+        </label>
+        <button class="btn-secondary" type="submit" id="emailBtn">Continue with Email</button>
+      </form>
+      <p class="hint" id="emailHint" hidden>Email sign-in is not available yet. Please use Google.</p>
+      </div>
+      <p class="hint error" id="authError" hidden></p>
+    </div>
+
+    <div id="authSent" hidden>
+      <div class="sent-icon"><svg class="ic ic-xl"><use href="/static/img/icons.svg#mail"/></svg></div>
+      <h2>Check your inbox</h2>
+      <p>We sent a sign-in link to <strong id="sentTo"></strong>. It works once and expires in <span id="sentMinutes">15</span> minutes.</p>
+      <p class="hint" id="devOutboxHint" hidden>Development mode: no email was sent. The message was saved to <code>data/dev_outbox/</code>.</p>
+      <button class="btn-secondary" type="button" id="resendBtn" disabled>Resend link</button>
+      <button class="btn-link" type="button" id="changeEmail">Use a different email</button>
+    </div>
+  </div>
+</div>
+
+<!-- Re-accept updated terms -->
+<div class="sheet-backdrop" id="termsSheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+    <h2 id="termsTitle">Updated Privacy Policy &amp; Terms</h2>
+    <p class="essentials">Please review and accept the current documents to keep using SToT.</p>
+    <label class="check">
+      <input type="checkbox" id="reacceptTerms">
+      <span>I agree to the <a href="/legal" target="_blank" rel="noopener">Privacy Policy &amp; Terms of Use</a>.</span>
+    </label>
+    <button class="btn-primary" type="button" id="reacceptBtn" disabled>Continue</button>
+  </div>
+</div>
+
+<!-- Connect Instagram confirmation -->
+<div class="sheet-backdrop" id="igSheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="igTitle">
+    <h2 id="igTitle">Connect Instagram</h2>
+    <p>You will be redirected to Instagram&rsquo;s official login page. Your login credentials are never entered into or stored by SToT.</p>
+    <div class="row-actions">
+      <button class="btn-primary small" type="button" id="igContinue">Continue</button>
+      <button class="btn-secondary" type="button" id="igCancel" data-close>Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- Transcript viewer -->
+<div class="sheet-backdrop" id="viewerSheet" hidden>
+  <div class="sheet sheet-tall" role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+    <button class="icon-btn sheet-close" data-close aria-label="Close"><svg class="ic ic-lg"><use href="/static/img/icons.svg#close"/></svg></button>
+    <h2 id="viewerTitle" class="ellipsis"></h2>
+    <p class="muted small" id="viewerMeta"></p>
+    <div class="transcript" id="viewerText"></div>
+    <div class="row-actions">
+      <button class="btn-secondary" type="button" id="viewerCopy"><svg class="ic"><use href="/static/img/icons.svg#copy"/></svg>Copy</button>
+      <a class="btn-primary small" id="viewerDownload" download><svg class="ic"><use href="/static/img/icons.svg#download"/></svg>Download TXT</a>
+    </div>
+  </div>
+</div>
+
+<!-- Research participation (Mission 03.2): one-time popup + category chooser -->
+<div class="research-backdrop" id="researchSheet" hidden>
+  <div class="research-card" role="dialog" aria-modal="true" aria-labelledby="researchTitle">
+    <button class="icon-btn sheet-close" id="researchClose" aria-label="Close"><svg class="ic ic-lg"><use href="/static/img/icons.svg#close"/></svg></button>
+    <div id="researchStep1">
+      <div class="research-icon"><svg class="ic ic-xl"><use href="/static/img/icons.svg#flask"/></svg></div>
+      <h2 id="researchTitle">Help improve SToT</h2>
+      <p class="research-text">Help improve SToT by sharing anonymous transcription insights for research and development. Only general topics, language and duration ranges are shared: never transcripts, audio, video, links or account details.</p>
+      <a class="research-link" href="/legal" target="_blank" rel="noopener">Privacy Policy</a> · <a class="research-link" href="/static/education-research-policy.html" target="_blank" rel="noopener">Research &amp; Data Policy</a>
+      <div class="research-actions">
+        <button class="btn-research primary" type="button" id="researchAllow">Allow</button>
+        <button class="btn-research" type="button" id="researchDecline">Not Now</button>
+      </div>
+      <p class="research-foot">Optional. Change or withdraw anytime in Settings.</p>
+    </div>
+    <div id="researchStep2" hidden>
+      <h2 id="researchStep2Title">Choose what to share</h2>
+      <p class="research-text small">Only the items you tick are collected, and only from now on. Past transcriptions are never included.</p>
+      <div class="research-scroll">
+        <ul class="research-cats" id="researchCatList"></ul>
+        <label class="check" id="researchRightsRow" hidden>
+          <input type="checkbox" id="researchRights">
+          <span>I confirm I own, or have permission to share, the content and metadata I contribute.</span>
+        </label>
+      </div>
+      <div class="research-actions">
+        <button class="btn-research primary" type="button" id="researchSave" disabled>Confirm</button>
+        <button class="btn-research" type="button" id="researchBack">Back</button>
+      </div>
+      <p class="research-foot">Optional. Change or withdraw anytime in Settings.</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/static/js/linktype.js?v=20261212-162"></script>
+<script src="/static/js/app.js?v=20261219-fix4"></script>
+<script src="/static/js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Administrator Login — SToT</title>
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+<div class="admin admin-narrow">
+<header class="admin-top">
+<span class="brand">SToT</span>
+<span class="admin-badge">Owner Access</span>
+</header>
+<section class="card">
+<h2>Administrator Login</h2>
+<p class="small muted">SToT administrator</p>
+<form id="ownerLogin" class="admin-form">
+<label for="email">Email address</label>
+<input class="text-input" id="email" type="email" autocomplete="username" required>
+<label for="password">Password</label>
+<input class="text-input" id="password" type="password" autocomplete="current-password" required>
+<button class="btn-primary" id="loginBtn" type="submit">Sign in</button>
+</form>
+<p id="message" role="alert" class="hint error"></p>
+</section>
+</div>
+<script src="/static/js/owner_login.js"></script>
+</body>
+</html>

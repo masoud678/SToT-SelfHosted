@@ -1,0 +1,121 @@
+# SToT-SelfHosted
+
+**Instagram speech-to-text and content intelligence that runs on your own computer.**
+
+Paste an Instagram link (or upload a video), get the transcript in the original language, transcribe a profile's latest posts in one batch, and analyze hooks, topics and performance with the built-in **ILIE** engine. Whisper runs locally on your CPU. There is no cloud service, no subscription and no account with anyone: you own the database, the credentials and the Meta app.
+
+![SToT home screen](docs/screenshots/03-home.jpg)
+
+> **Honest scope.** SToT uses only access that Instagram and Meta allow. It does not use cookies, rotate IP addresses or scrape around restrictions. Some posts cannot be retrieved (rate limits, Meta withholding a video file, private accounts); SToT tells you exactly why and offers **Upload Video**. See [Known limitations](docs/KNOWN_LIMITATIONS.md).
+
+## Contents
+[Features](#features) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Quick start](#quick-start) · [Connect Instagram](#connect-your-own-instagram-account) · [ILIE](#ilie-content-intelligence) · [Platforms and hardware](#supported-platforms-and-hardware) · [Limitations](#known-limitations) · [Privacy and security](#privacy-and-security) · [License](#license) · [Acknowledgments](#dependency-acknowledgments)
+
+## Features
+
+- **Single post:** Share → Copy Link → Paste → Start → Result. `/p/`, `/reel/` and `/share/` links; no username field, no second link, ever.
+- **Profile batch:** the latest 1–50 videos of an account through Meta's official Business Discovery API (your own Meta app). Every requested post ends in exactly one state: completed, deferred (rate limit, retried a bounded number of times), skipped with a stated reason, or failed. Per-post results and batch totals are shown; failed requests are refunded.
+- **Upload Video:** MP4, MOV, M4V, WebM, MKV, 3GP, AVI. Works fully offline.
+- **Local Whisper** (`faster-whisper`, CPU, int8): original-language text, automatic language detection, Persian, English and 90+ languages.
+- **Outputs:** preview, copy, TXT per post and combined TXT, optional MP3, searchable history with a configurable retention period.
+- **ILIE** analytics and learning pipeline, administrator dashboard and four **JSON export** modes (single post, batch, profile, master).
+- **Self-hosted administration:** first-run setup wizard, local password sign-in, optional two-factor for the admin pages, configurable limits, encrypted backup and restore, command-line admin tool.
+- **Private by default:** listens on `127.0.0.1`, no telemetry leaves the machine, research collection is off and consent-based.
+- Responsive web app (works on phones through your own computer or server, installable as a PWA).
+
+## Screenshots
+
+| Setup | Sign in | Home |
+|---|---|---|
+| ![Setup](docs/screenshots/01-setup.jpg) | ![Sign in](docs/screenshots/02-sign-in.jpg) | ![Home](docs/screenshots/03-home.jpg) |
+
+| Upload result (real local Whisper run on a synthetic sample) | History | Limits / About |
+|---|---|---|
+| ![Result](docs/screenshots/04-upload-result.jpg) | ![History](docs/screenshots/05-history.jpg) | ![About](docs/screenshots/06-about-limits.jpg) |
+
+| Admin login | ILIE dashboard (**synthetic demo data**) |
+|---|---|
+| ![Admin login](docs/screenshots/07-admin-login.jpg) | ![ILIE](docs/screenshots/08-ilie-dashboard.jpg) |
+
+The history screenshot also lists rows from `tools/seed_demo_data.py` (synthetic; labelled `instagram.com/reel/x..`). Instagram single-post and batch screens depend on your own Meta app, so they are not shown here; [record them yourself](docs/video/VIDEO_DEMO_PACKAGE.md).
+
+## Architecture
+
+```mermaid
+flowchart LR
+  B["Browser<br/>(desktop / phone)"] --> A["SToT (FastAPI, one process)"]
+  A --> Q["Job queue + worker"]
+  Q --> I["Instagram layer<br/>Meta Graph API (your app)<br/>anonymous best effort"]
+  Q --> W["Whisper (CPU)<br/>PyAV + FFmpeg"]
+  Q --> L["ILIE engine"]
+  A --> D[("SQLite + local files")]
+  L --> D
+  W -. "model downloaded once" .-> H["Hugging Face"]
+```
+
+Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Quick start
+
+**Docker (Windows, macOS, Linux):**
+```bash
+git clone https://github.com/<you>/SToT-SelfHosted.git && cd SToT-SelfHosted
+cp .env.example .env
+docker compose up -d --build
+docker compose logs app          # shows the one-time setup token
+```
+**Without Docker:** `scripts/install.sh` then `scripts/start.sh` (Linux/macOS) or `scripts\install.bat` then `scripts\start.bat` (Windows). Needs Python 3.11 or newer.
+
+Open **<http://localhost:8000>**, finish the setup page (administrator email, password, token) and you are in. First transcription downloads the Whisper `base` model (~140 MB). Full guide: [docs/INSTALLATION.md](docs/INSTALLATION.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Backup and restore](docs/INSTALLATION.md#backup-and-restore) · [Phone access and HTTPS](docs/MOBILE_AND_HTTPS.md).
+
+| | |
+|---|---|
+| Start / stop (Docker) | `docker compose up -d` / `docker compose down` |
+| Start / stop (native) | `scripts/start.sh` (`Ctrl+C`) · `scripts\start.bat` |
+| Reset a password | `python tools/stot_admin.py set-password you@example.com` |
+
+## Connect your own Instagram account
+
+SToT ships with **no** Meta credentials. Create your own Meta developer app (free), add Instagram **Business/Creator** accounts as testers, put `META_APP_ID`, `META_APP_SECRET` and `META_CONFIG_ID` into `.env`, and press **Connect Instagram**. You log in on Meta's own page; SToT never sees your Instagram password and stores the token encrypted.
+
+Required permission: `instagram_basic` only. Eligible accounts: Business or Creator. App Review, Live mode and Business Verification are required only if *other people* will connect their accounts to your instance; a personal instance works in Development mode. Step-by-step: **[docs/META_SETUP.md](docs/META_SETUP.md)**. Provider restrictions: [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md).
+
+## ILIE content intelligence
+
+Rule-based, local and explainable: topic classification (English/Persian), 20 hook types, script structure, caption/CTA, communication style, engagement and virality indicators with peer comparisons, strategy associations marked *evidence* or *exploratory*, a hold-out evaluated learning pipeline (a version is activated only when the gate passes) and four admin-only JSON export modes. Scores are indicators, not guarantees. See [docs/ILIE.md](docs/ILIE.md).
+
+## Supported platforms and hardware
+
+| | |
+|---|---|
+| OS | Windows 10/11, macOS 12+, Linux (x86-64 and ARM64) |
+| Run with | Docker (Compose v2) or Python 3.11–3.14 |
+| CPU / RAM / disk | 2 cores / 2 GB / 3 GB minimum; 4+ cores, 8 GB and 10 GB recommended for larger models |
+| GPU | Not required |
+| Network | First model download, Instagram access. Uploaded videos work offline |
+| FFmpeg | Bundled through PyAV and `imageio-ffmpeg`; nothing to install |
+
+## Known limitations
+
+- Instagram frequently rate-limits anonymous access (HTTP 429); Meta does not return video files for some accounts; the owner of an arbitrary pasted post cannot be identified without Meta's oEmbed permission; private accounts, stories and carousels are not supported.
+- Whisper accuracy depends on audio quality and language; no diarization or translation.
+- YouTube is off by default (terms of service). ILIE scores are heuristics.
+- Docker deployment was built from the files in this repository; see the test report for exactly what was and was not run.
+
+Full list: [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md).
+
+## Privacy and security
+
+Everything stays on your machine: database, transcripts, tokens (AES-GCM encrypted), models. No telemetry, analytics, ads or external CDN. Admin pages are served only on private addresses or HTTPS and need two-factor on public HTTPS. Hardened container (read-only filesystem, no capabilities). Details: [SECURITY.md](SECURITY.md), [legal/PRIVACY_POLICY.md](legal/PRIVACY_POLICY.md) (a template: edit it before letting others use your instance).
+
+## Responsible use
+
+Process only content you own or are allowed to process, and follow Instagram's, Meta's and YouTube's terms. SToT is not affiliated with or endorsed by Instagram or Meta.
+
+## License
+
+**Pending owner approval.** The repository intentionally has no `LICENSE` file yet; Apache-2.0 is recommended (candidate text in [docs/license-candidates](docs/license-candidates/), reasoning in [docs/LICENSE_AUDIT.md](docs/LICENSE_AUDIT.md)). The SToT name and logo are not covered by the code license ([docs/BRAND_AND_ASSETS.md](docs/BRAND_AND_ASSETS.md)).
+
+## Dependency acknowledgments
+
+SToT is built on excellent open-source work: [FastAPI](https://fastapi.tiangolo.com/) / [Starlette](https://www.starlette.io/) / [Uvicorn](https://www.uvicorn.org/), [Pydantic](https://docs.pydantic.dev/), [faster-whisper](https://github.com/SYSTRAN/faster-whisper) and [CTranslate2](https://github.com/OpenNMT/CTranslate2) with [OpenAI Whisper](https://github.com/openai/whisper) models, [PyAV](https://github.com/PyAV-Org/PyAV), [FFmpeg](https://ffmpeg.org/) (via imageio-ffmpeg), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [HTTPX](https://www.python-httpx.org/), [cryptography](https://cryptography.io/), [NumPy](https://numpy.org/), [psutil](https://github.com/giampaolo/psutil), [joserfc](https://jose.authlib.org/), [itsdangerous](https://itsdangerous.palletsprojects.com/). Full list with licenses: [docs/LICENSE_AUDIT.md](docs/LICENSE_AUDIT.md).

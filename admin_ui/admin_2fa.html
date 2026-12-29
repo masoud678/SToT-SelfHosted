@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Admin verification — SToT</title>
+<link rel="icon" href="/static/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+<div class="admin admin-narrow">
+  <header class="admin-top">
+    <a class="brand" href="/"><img src="/static/img/logo.svg" alt="" class="brand-logo"><span>SToT</span></a>
+    <span class="admin-badge">Owner dashboard</span>
+  </header>
+
+  <section class="card" id="enroll" hidden>
+    <h2>Set up two-factor authentication</h2>
+    <p class="small">Two-factor authentication is required for the owner dashboard. Add this key to an authenticator app (Google Authenticator, Microsoft Authenticator, 1Password or iPhone Passwords).</p>
+    <p class="small"><a id="otpLink" href="#">Open in authenticator app</a> (on this device)</p>
+    <p class="small muted">Or enter this key manually:</p>
+    <p class="secret" id="secret">…</p>
+    <form class="admin-form" id="enrollForm" autocomplete="off">
+      <label class="small" for="enrollCode">6-digit code from the app</label>
+      <input class="text-input" id="enrollCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+      <button class="btn-primary small" type="submit">Verify and turn on</button>
+    </form>
+  </section>
+
+  <section class="card" id="recovery" hidden>
+    <h2>Save your recovery codes</h2>
+    <p class="small">Each code works once if you lose your authenticator. They are shown <strong>only now</strong>. Store them somewhere safe and offline.</p>
+    <ul class="codes" id="codes"></ul>
+    <a class="btn-primary small" href="/admin">Continue to dashboard</a>
+  </section>
+
+  <section class="card" id="verify" hidden>
+    <h2>Two-factor verification</h2>
+    <p class="small">Enter the 6-digit code from your authenticator app, or a recovery code.</p>
+    <form class="admin-form" id="verifyForm" autocomplete="off">
+      <label class="small" for="verifyCode">Code</label>
+      <input class="text-input" id="verifyCode" autocomplete="one-time-code" maxlength="13">
+      <button class="btn-primary small" type="submit">Verify</button>
+    </form>
+  </section>
+  <p class="small" id="msg" aria-live="polite"></p>
+</div>
+<script src="/static/js/admin_2fa.js?v=191"></script>
+</body>
+</html>

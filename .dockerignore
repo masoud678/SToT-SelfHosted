@@ -1,0 +1,16 @@
+.venv
+.git
+.env
+.env.*
+!.env.example
+data
+research_data
+backups
+models
+tests
+docs
+screenshots
+test-results
+**/__pycache__
+*.pyc
+*.log

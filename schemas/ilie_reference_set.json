@@ -1,0 +1,267 @@
+{
+ "description": "Independently written, human-labelled reference sentences for measuring the ILIE fixed-vocabulary classifier. Not training data. Add samples; never edit a label to make a score look better.",
+ "version": 1,
+ "samples": [
+  {
+   "lang": "en",
+   "text": "In this tutorial I walk you through a beginner lesson on soldering.",
+   "topics": [
+    "Education"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "We tested the new ESP32 board with a Python script and Wi-Fi.",
+   "topics": [
+    "Technology"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "The robot arm uses three servos controlled by an Arduino.",
+   "topics": [
+    "Robotics",
+    "Technology"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Our HVAC compressor keeps failing because of a refrigerant leak.",
+   "topics": [
+    "Engineering"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Starting a business needs a marketing plan and a few investors.",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "We booked a flight and a hotel for our trip to Istanbul.",
+   "topics": [
+    "Travel"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Today's recipe uses fresh ingredients from my kitchen.",
+   "topics": [
+    "Cooking"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "He scored twice in the football match last night.",
+   "topics": [
+    "Sports"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "I woke up late and had a coffee.",
+   "topics": []
+  },
+  {
+   "lang": "en",
+   "text": "The weather is nice today, let's go for a walk.",
+   "topics": []
+  },
+  {
+   "lang": "en",
+   "text": "Machine learning models need good training data.",
+   "topics": [
+    "Technology"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "How to bake sourdough bread at home.",
+   "topics": [
+    "Cooking"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "The quarterly revenue grew by ten percent.",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "A great beach destination with cheap tickets.",
+   "topics": [
+    "Travel"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "The goalkeeper saved a penalty in the final.",
+   "topics": [
+    "Sports"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "This course teaches students how to study faster.",
+   "topics": [
+    "Education"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Building a 3D printed housing for the electronics project.",
+   "topics": [
+    "Engineering"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "The speaker and microphone are connected to the screen module.",
+   "topics": [
+    "Technology"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Jazz music and a quiet evening.",
+   "topics": []
+  },
+  {
+   "lang": "en",
+   "text": "Tennis players train every morning.",
+   "topics": [
+    "Sports"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Marketing a startup on a small budget.",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Learning a new language through daily lessons.",
+   "topics": [
+    "Education"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Cooking dinner for the family using the oven.",
+   "topics": [
+    "Cooking"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Robotics club building servo-driven walkers.",
+   "topics": [
+    "Robotics"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "The airline cancelled my flight.",
+   "topics": [
+    "Travel"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Basketball and soccer practice for the kids.",
+   "topics": [
+    "Sports"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Embedded systems programming for beginners.",
+   "topics": [
+    "Engineering"
+   ]
+  },
+  {
+   "lang": "en",
+   "text": "Thanks for watching, see you next time.",
+   "topics": []
+  },
+  {
+   "lang": "en",
+   "text": "Can you pass me the salt?",
+   "topics": []
+  },
+  {
+   "lang": "fa",
+   "text": "امروز درباره هوش مصنوعی صحبت می‌کنیم",
+   "topics": [
+    "Technology"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "این ربات با سروو کار می‌کند",
+   "topics": [
+    "Robotics",
+    "Technology"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "طرز تهیه قورمه سبزی با مواد اولیه تازه",
+   "topics": [
+    "Cooking"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "سفر به استانبول و رزرو هتل",
+   "topics": [
+    "Travel"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "مسابقه فوتبال دیشب خیلی هیجان انگیز بود",
+   "topics": [
+    "Sports"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "من امروز دیر از خواب بیدار شدم",
+   "topics": []
+  },
+  {
+   "lang": "fa",
+   "text": "مهندسی برق و الکترونیک",
+   "topics": [
+    "Engineering"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "آموزش گام به گام نصب نرم افزار",
+   "topics": [
+    "Education"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "بازاریابی و کسب و کار کوچک",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "lang": "fa",
+   "text": "امروز هوا خیلی خوب است",
+   "topics": []
+  }
+ ]
+}

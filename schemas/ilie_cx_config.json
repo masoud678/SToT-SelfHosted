@@ -1,0 +1,17 @@
+{
+  "config_version": "cx-1.0",
+  "windows_hours": {"first_hour": 1, "first_24h": 24, "first_3d": 72, "first_7d": 168, "first_30d": 720},
+  "window_tolerance": 0.25,
+  "min_observation_gap_hours": 1.0,
+  "follower_bands": [10000, 100000, 1000000],
+  "age_bands_days": [7, 30, 90],
+  "duration_bands_s": [15, 30, 60, 90],
+  "min_group_size": 5,
+  "tiers": {"top_percentile": 75, "low_percentile": 25},
+  "evidence": {"min_posts": 8, "moderate_posts": 15, "strong_posts": 30, "moderate_accounts": 2, "strong_accounts": 3, "z_moderate": 1.64, "z_strong": 2.58},
+  "trends": {"min_posts_per_period": 10, "period_days": 30},
+  "learning": {"min_posts": 30, "holdout_fraction": 0.3, "min_holdout_posts": 10, "min_holdout_per_class": 2, "min_auc": 0.6,
+               "min_auc_improvement_over_active": 0.02, "min_account_generalization_auc": 0.55, "min_accounts_for_generalization": 3,
+               "prior_strength": 3, "taxonomy_min_f1_gain": 0.005, "taxonomy_max_language_drop": 0.02,
+               "mined_term_min_posts": 3, "mined_term_min_accounts": 2, "mined_term_purity": 0.6}
+}

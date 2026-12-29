@@ -1,0 +1,763 @@
+{
+ "name": "ilie-eval-frozen",
+ "version": 1,
+ "description": "Frozen evaluation set. Authored separately from the training seed; never used for training. Extend only by adding samples.",
+ "samples": [
+  {
+   "id": "eval-001",
+   "lang": "en",
+   "text": "Researchers released an open model that runs on a phone without internet.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-002",
+   "lang": "en",
+   "text": "The firmware update fixed the Bluetooth bug on the headset.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-003",
+   "lang": "en",
+   "text": "I am learning to build apps with a cloud database.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-004",
+   "lang": "en",
+   "text": "The pump needs a bigger motor and a stronger coupling.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-005",
+   "lang": "en",
+   "text": "We tested the prototype for heat and vibration before the launch.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-006",
+   "lang": "en",
+   "text": "Insulating the pipes reduced the energy used by the boiler.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-007",
+   "lang": "en",
+   "text": "Her robot vacuum maps the room and returns to its charger.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-008",
+   "lang": "en",
+   "text": "The surgeon controls a robotic arm with tiny precise movements.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-009",
+   "lang": "en",
+   "text": "The school introduced a new reading programme for first graders.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-010",
+   "lang": "en",
+   "text": "He tutors classmates in algebra after class.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-011",
+   "lang": "en",
+   "text": "The bakery doubled its sales after opening an online shop.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-012",
+   "lang": "en",
+   "text": "Investors worry about inflation and rising interest rates.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-013",
+   "lang": "en",
+   "text": "We spent a week exploring temples and street food in Bangkok.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-014",
+   "lang": "en",
+   "text": "The ferry to the island leaves at dawn every day.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-015",
+   "lang": "en",
+   "text": "Whisk the eggs with sugar until the mixture turns pale.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-016",
+   "lang": "en",
+   "text": "Roast the vegetables with rosemary and serve them hot.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-017",
+   "lang": "en",
+   "text": "The sprinter broke the national record at the championship.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-018",
+   "lang": "en",
+   "text": "Both teams struggled in the rain but the visitors scored first.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-019",
+   "lang": "en",
+   "text": "The warehouse robots use machine learning to plan their routes.",
+   "topics": [
+    "Robotics",
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-020",
+   "lang": "en",
+   "text": "The hotel chain plans to expand to twenty new cities next year.",
+   "topics": [
+    "Business",
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-021",
+   "lang": "en",
+   "text": "I spent the afternoon reading on the balcony.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-022",
+   "lang": "en",
+   "text": "They argued about where to put the new bookshelf.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-023",
+   "lang": "en",
+   "text": "The film ended with a long quiet scene by the sea.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-024",
+   "lang": "en",
+   "text": "He whistled a tune while watering the plants.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-025",
+   "lang": "fa",
+   "text": "پژوهشگران یک مدل باز منتشر کردند که بدون اینترنت روی گوشی اجرا می‌شود.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-026",
+   "lang": "fa",
+   "text": "به‌روزرسانی میان‌افزار مشکل بلوتوث هدفون را برطرف کرد.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-027",
+   "lang": "fa",
+   "text": "دارم یاد می‌گیرم با پایگاه داده ابری اپلیکیشن بسازم.",
+   "topics": [
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-028",
+   "lang": "fa",
+   "text": "پمپ به موتور بزرگ‌تر و کوپلینگ محکم‌تر نیاز دارد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-029",
+   "lang": "fa",
+   "text": "نمونه اولیه را پیش از عرضه برای گرما و لرزش آزمایش کردیم.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-030",
+   "lang": "fa",
+   "text": "عایق‌کاری لوله‌ها مصرف انرژی دیگ را کم کرد.",
+   "topics": [
+    "Engineering"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-031",
+   "lang": "fa",
+   "text": "جاروبرقی رباتیک او اتاق را نقشه‌برداری می‌کند و به شارژر برمی‌گردد.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-032",
+   "lang": "fa",
+   "text": "جراح با حرکات ظریف یک بازوی رباتیک را کنترل می‌کند.",
+   "topics": [
+    "Robotics"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-033",
+   "lang": "fa",
+   "text": "مدرسه برنامه جدید خواندن را برای کلاس اولی‌ها شروع کرد.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-034",
+   "lang": "fa",
+   "text": "او بعد از کلاس به هم‌کلاسی‌ها جبر درس می‌دهد.",
+   "topics": [
+    "Education"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-035",
+   "lang": "fa",
+   "text": "نانوایی بعد از راه‌اندازی فروشگاه اینترنتی فروشش را دو برابر کرد.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-036",
+   "lang": "fa",
+   "text": "سرمایه‌گذاران نگران تورم و بالا رفتن نرخ بهره هستند.",
+   "topics": [
+    "Business"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-037",
+   "lang": "fa",
+   "text": "یک هفته در بانکوک معبد و غذای خیابانی دیدیم.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-038",
+   "lang": "fa",
+   "text": "کشتی جزیره هر روز سپیده‌دم حرکت می‌کند.",
+   "topics": [
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-039",
+   "lang": "fa",
+   "text": "تخم‌مرغ‌ها را با شکر هم بزنید تا رنگ مخلوط روشن شود.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-040",
+   "lang": "fa",
+   "text": "سبزیجات را با رزماری برشته کنید و داغ سرو کنید.",
+   "topics": [
+    "Cooking"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-041",
+   "lang": "fa",
+   "text": "دونده رکورد ملی را در مسابقات قهرمانی شکست.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-042",
+   "lang": "fa",
+   "text": "هر دو تیم زیر باران سخت بازی کردند اما میهمان اول گل زد.",
+   "topics": [
+    "Sports"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-043",
+   "lang": "fa",
+   "text": "ربات‌های انبار برای برنامه‌ریزی مسیر از یادگیری ماشین استفاده می‌کنند.",
+   "topics": [
+    "Robotics",
+    "Technology"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-044",
+   "lang": "fa",
+   "text": "زنجیره هتل قصد دارد سال آینده در بیست شهر جدید شعبه بزند.",
+   "topics": [
+    "Business",
+    "Travel"
+   ],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-045",
+   "lang": "fa",
+   "text": "بعدازظهر را روی بالکن کتاب خواندم.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-046",
+   "lang": "fa",
+   "text": "درباره جای کتابخانه جدید بحث کردند.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-047",
+   "lang": "fa",
+   "text": "فیلم با یک صحنه طولانی و آرام کنار دریا تمام شد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  },
+  {
+   "id": "eval-048",
+   "lang": "fa",
+   "text": "او هنگام آبیاری گیاهان آهنگی سوت می‌زد.",
+   "topics": [],
+   "provenance": {
+    "source": "authored for SToT by the engineering team",
+    "license": "CC0-1.0",
+    "authorized": true,
+    "third_party_content": false,
+    "consent_scope": "isolated_test_dataset",
+    "contains_personal_data": false
+   }
+  }
+ ]
+}
