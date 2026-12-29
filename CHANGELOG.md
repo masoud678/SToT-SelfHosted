@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 — self-hosted edition (unreleased until the owner approves publication)
+## 1.0.0-beta — self-hosted edition
 - Standalone release derived from the SToT hosted build "r8 extraction-reliability".
 - First-run `/setup` with a one-time token; one local password for sign-in and administration; `tools/stot_admin.py` for recovery.
 - Bring-your-own Meta app (see `docs/META_SETUP.md`); no bundled credentials, accounts or analytics data.

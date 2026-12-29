@@ -2,17 +2,12 @@
 
 Audit date: 2026-12-29. Scope: everything in this repository and everything `pip install -r requirements.txt` / the Docker build pulls in at runtime.
 
-## 1. Recommendation for the project license (owner decision required)
+## 1. Project license (decided by the owner)
 
-The repository ships **without a `LICENSE` file on purpose**: without one the code is "all rights reserved" and nobody may reuse it. Pick one before publishing; the candidate text is in `docs/license-candidates/`.
+**Apache-2.0** for the original source code and documentation (`LICENSE`, `NOTICE`). Reasons: permissive, includes a patent grant and a trademark carve-out, and is compatible
+with every dependency below. Alternatives considered: AGPL-3.0-or-later (network copyleft; fewer corporate contributors) and MIT (no patent grant).
 
-| Option | Why choose it | Trade-off |
-|---|---|---|
-| **Apache-2.0 (recommended)** | Permissive, widely accepted by companies and contributors, includes an explicit patent grant and a trademark carve-out. Compatible with every dependency below. Best for a public portfolio project that should be easy to adopt and contribute to. | Anyone may build a closed or hosted product from it. |
-| AGPL-3.0-or-later | Network copyleft: anyone who runs a modified SToT as a service must publish their changes. Good if you want to prevent closed hosted forks. | Many companies avoid AGPL code; fewer contributors. Text not bundled here (obtain from gnu.org). |
-| MIT | Shortest and most permissive. | No patent grant, no trademark language. |
-
-Whichever you choose: add `LICENSE` (exact text), keep `NOTICE`, and keep the **brand carve-out** in `docs/BRAND_AND_ASSETS.md` (code licensed; the SToT name and logo are not).
+The **SToT name, logo and icons are not licensed for reuse** (see `docs/BRAND_AND_ASSETS.md`); their provenance is still being verified. `THIRD_PARTY_NOTICES.md` lists redistribution points.
 
 ## 2. Python dependencies (runtime)
 

@@ -6,9 +6,9 @@ import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.0-beta"
 # Backend-only revision (the frontend has its own content-derived build id). Bump with every backend release.
-BACKEND_VERSION = "1.0.0-selfhosted (based on r8 extraction-reliability)"
+BACKEND_VERSION = "1.0.0-beta-selfhosted (based on r8 extraction-reliability)"
 ROOT = Path(__file__).resolve().parent.parent
 
 # Legal document versions. Bump these when the documents change; users are then

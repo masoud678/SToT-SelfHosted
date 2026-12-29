@@ -3,7 +3,7 @@
 Nothing has been published. Tick every box before making the repository public. Items marked **OWNER** need a decision or an action only the owner can take.
 
 ## A. Decisions (OWNER)
-- [ ] **License chosen** and `LICENSE` added (recommended Apache-2.0; text in `docs/license-candidates/Apache-2.0.txt`; reasoning in `docs/LICENSE_AUDIT.md`). Add a copyright line (`Copyright 2026 <your name>`) in a new `NOTICE` file.
+- [x] **License: Apache-2.0** (owner decision, 2026-12-29): `LICENSE`, `NOTICE` and `THIRD_PARTY_NOTICES.md` added. Replace the copyright holder line in `NOTICE` if you want your own name on it.
 - [ ] **Logo, wordmark and icons** may be published (`static/img/stot-*.png`, `static/icons/v3/`); keep the brand carve-out in `docs/BRAND_AND_ASSETS.md`.
 - [ ] **Icon set provenance** confirmed for `static/img/icons.svg` (original work or a permissive set).
 - [ ] **Attribution text** in the footer ("SToT open source") and README is what you want (the earlier hosted edition carried the owner company name in its footer; it was removed from this edition).

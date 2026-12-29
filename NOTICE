@@ -1,0 +1,10 @@
+SToT-SelfHosted
+Copyright 2026 The SToT-SelfHosted authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE) for its original source code and documentation.
+
+Not covered by that license:
+  - The SToT name, wordmark, logo and app icons (static/img/stot-*, static/icons/). They are used here as the project's branding;
+    see docs/BRAND_AND_ASSETS.md. Their rights are being verified; do not reuse them for another product.
+  - Third-party software installed at build or run time (see THIRD_PARTY_NOTICES.md), which stays under its own licenses.
+  - Speech-recognition model weights downloaded from Hugging Face on first use, which stay under their own license.

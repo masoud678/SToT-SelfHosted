@@ -114,7 +114,7 @@ Process only content you own or are allowed to process, and follow Instagram's, 
 
 ## License
 
-**Pending owner approval.** The repository intentionally has no `LICENSE` file yet; Apache-2.0 is recommended (candidate text in [docs/license-candidates](docs/license-candidates/), reasoning in [docs/LICENSE_AUDIT.md](docs/LICENSE_AUDIT.md)). The SToT name and logo are not covered by the code license ([docs/BRAND_AND_ASSETS.md](docs/BRAND_AND_ASSETS.md)).
+Original source code and documentation: **Apache License 2.0** ([LICENSE](LICENSE), [NOTICE](NOTICE)). Third-party packages keep their own licenses ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [docs/LICENSE_AUDIT.md](docs/LICENSE_AUDIT.md)). The SToT name, logo and icons are branding and are not licensed for reuse in other products ([docs/BRAND_AND_ASSETS.md](docs/BRAND_AND_ASSETS.md); asset rights are still being verified). No prebuilt Docker images are published because the bundled FFmpeg build is GPL.
 
 ## Dependency acknowledgments
 
