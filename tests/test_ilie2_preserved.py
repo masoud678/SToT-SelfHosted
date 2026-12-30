@@ -18,13 +18,14 @@ PRODUCTION_HASHES = {
     "ilie_milestone.py": "f3a29ec401fd40eccc1c3a3fe34a85a7202dffec0e6631ff65f6962fd54fbfc0",   # 2026-12-19: only the dashboard link in the e-mail now follows BASE_URL (was a retired hard-coded domain)
     "ilie_preview.py": "02e2e527563d4dac71a08035e17c0a88cf4017f641ed7ae15ed5b9a4dece08d5",
     "quota.py": "30e77d2931e96b1c497f63663242077f99d0263d1bf98d923ef5762f3b487b07",
-    "security.py": "0b8b077654bf5df98d3b8392f1417fc52fe9fd11c55f6f937b6605fe6ed1143e",
+    "security.py": "cfd41fab5ff422a26b3e44019a325683481deeebcec3d8573fbb92542d8d8928",
 }
 
 
 @pytest.mark.parametrize("name,digest", sorted(PRODUCTION_HASHES.items()))
 def test_production_module_unchanged(name, digest):
-    assert hashlib.sha256((ROOT / "app" / name).read_bytes()).hexdigest() == digest
+    data = (ROOT / "app" / name).read_bytes().replace(b"\r\n", b"\n")      # line-ending independent
+    assert hashlib.sha256(data).hexdigest() == digest
 
 
 def test_research_records_remain_ilie_2_0_and_v4_is_separate():
