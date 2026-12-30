@@ -1,7 +1,7 @@
 av==19.0.2
 cryptography==51.0.1
 ctranslate2==4.9.2
-fastapi==0.166.0
+fastapi==0.168.5
 faster-whisper==1.2.1
 httpx==0.29.0
 imageio-ffmpeg==0.8.2
