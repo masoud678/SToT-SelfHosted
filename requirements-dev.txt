@@ -1,5 +1,5 @@
 -r requirements.txt
 playwright==1.65.3
 pytest==9.2.0
-aiosmtpd>=1.4
+aiosmtpd>=1.4.6
 pip-audit
