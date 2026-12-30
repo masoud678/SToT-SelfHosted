@@ -56,7 +56,7 @@ Goal: show that SToT is a real, independent, self-hosted tool: install it, conne
 
 ## Screenshots (generated from this release)
 
-`docs/screenshots/` contains real captures of this build: `01-setup.png`, `02-sign-in.png`, `03-home.png`, `04-upload-result.png`, `05-history.png`, `06-about-limits.png`, `07-admin-login.png`, `08-ilie-dashboard.png`. Instagram-connection, single-post and batch screens must be recorded with **your** Meta app; they are not included because they need live Meta access.
+`docs/screenshots/` contains six captures of this build (`01-main-interface`, `02-single-post`, `03-batch`, `04-download-options`, `05-ilie-analytics`, `06-json-export`; the batch screens use fabricated, labelled data). Live Instagram connection, single-post and batch screens must be recorded with **your** Meta app; they are not included because they need live Meta access.
 
 ## Thumbnail / title ideas
 "Self-hosted Instagram transcription + analytics (Whisper, no cloud)" · "I built my own Instagram speech-to-text. It runs offline."

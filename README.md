@@ -4,7 +4,7 @@
 
 Paste an Instagram link (or upload a video), get the transcript in the original language, transcribe a profile's latest posts in one batch, and analyze hooks, topics and performance with the built-in **ILIE** engine. Whisper runs locally on your CPU. There is no cloud service, no subscription and no account with anyone: you own the database, the credentials and the Meta app.
 
-![SToT home screen](docs/screenshots/03-home.jpg)
+<p align="center"><img src="docs/screenshots/01-main-interface.jpg" alt="SToT main interface" width="820"></p>
 
 > **Honest scope.** SToT uses only access that Instagram and Meta allow. It does not use cookies, rotate IP addresses or scrape around restrictions. Some posts cannot be retrieved (rate limits, Meta withholding a video file, private accounts); SToT tells you exactly why and offers **Upload Video**. See [Known limitations](docs/KNOWN_LIMITATIONS.md).
 
@@ -33,19 +33,24 @@ Paste an Instagram link (or upload a video), get the transcript in the original 
 
 ## Screenshots
 
-| Setup | Sign in | Home |
-|---|---|---|
-| ![Setup](docs/screenshots/01-setup.jpg) | ![Sign in](docs/screenshots/02-sign-in.jpg) | ![Home](docs/screenshots/03-home.jpg) |
+> **All screenshots use synthetic demo data** and were taken from a clean local install of this release (`v1.0.0-beta`, Whisper "base" on CPU). They contain no personal information, no Meta credentials or tokens, and no real Instagram accounts or posts. Instagram features need **your own Meta API credentials and your own Instagram account** ([setup guide](docs/META_SETUP.md)). **YouTube integration is under development** and is not shown.
 
-| Upload result (real local Whisper run on a synthetic sample) | History | Limits / About |
-|---|---|---|
-| ![Result](docs/screenshots/04-upload-result.jpg) | ![History](docs/screenshots/05-history.jpg) | ![About](docs/screenshots/06-about-limits.jpg) |
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/01-main-interface.jpg" alt="Main interface"><br><b>1. Main interface</b><br>Paste an Instagram link or upload a video, choose language and model, and start.</td>
+<td width="50%"><img src="docs/screenshots/02-single-post.jpg" alt="Single-post transcription"><br><b>2. Single-post transcription</b><br>A real local Whisper run on the bundled <i>synthetic</i> sample video (<code>samples/synthetic_demo_video.mp4</code>).</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/03-batch.jpg" alt="Batch transcription"><br><b>3. Batch transcription</b><br>A five-post profile batch. <i>Illustration:</i> the rows are fabricated and labelled "synthetic"; a live batch needs your own Meta app.</td>
+<td width="50%"><img src="docs/screenshots/04-download-options.jpg" alt="Download options"><br><b>4. Download options</b><br>Per-post TXT, MP3 and video downloads, plus "Download All TXT" (same synthetic batch).</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/05-ilie-analytics.jpg" alt="ILIE analytics"><br><b>5. ILIE analytics</b><br>Admin dashboard over <i>synthetic</i> data from <code>tools/seed_demo_data.py</code>: 3 demo accounts, 42 posts.</td>
+<td width="50%"><img src="docs/screenshots/06-json-export.jpg" alt="JSON export"><br><b>6. JSON export</b><br>Master, single-post, profile and batch exports, validated against schema 6.0 before download (synthetic data).</td>
+</tr>
+</table>
 
-| Admin login | ILIE dashboard (**synthetic demo data**) |
-|---|---|
-| ![Admin login](docs/screenshots/07-admin-login.jpg) | ![ILIE](docs/screenshots/08-ilie-dashboard.jpg) |
-
-The history screenshot also lists rows from `tools/seed_demo_data.py` (synthetic; labelled `instagram.com/reel/x..`). Instagram single-post and batch screens depend on your own Meta app, so they are not shown here; [record them yourself](docs/video/VIDEO_DEMO_PACKAGE.md).
+How the screenshots were made: items 1, 2, 5 and 6 are the running application. Items 3 and 4 show the real batch screen rendered with a fabricated, clearly labelled response, because a live profile batch cannot be run without a user-owned Meta app. Live Meta, mobile-device and public-HTTPS behaviour is listed as not verified in the [verification status](#verification-status-v100-beta).
 
 ## Architecture
 
