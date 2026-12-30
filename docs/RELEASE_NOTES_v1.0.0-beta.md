@@ -2,6 +2,13 @@
 
 **Status: beta.** First public-ready build of the self-hosted edition. Core local features are tested; Meta-dependent and mobile paths are **not verified live** (see below).
 
+## Important notes
+- **Self-hosted:** SToT runs independently on your own system or server.
+- **Meta API:** you must create and configure your own Meta API credentials and connect your own Instagram account.
+- **Security:** the author's Meta credentials, access tokens, private data and server infrastructure are not included or shared.
+- **Instagram access:** available features depend on Meta's permissions and API restrictions.
+- **YouTube:** integration is under development and planned for a future release.
+
 ## What it is
 A self-hosted web app that turns speech in videos into text with a local Whisper model (CPU), keeps a searchable history, and offers an admin-only
 **ILIE Content Intelligence** dashboard (hook and content analysis, performance and virality analytics, four JSON export modes, a learning/evaluation
@@ -10,7 +17,7 @@ pipeline that never activates itself). Runs on your own computer at `http://loca
 ## Highlights
 - First-run `/setup` with a one-time token; one local password for sign-in and the admin area; admin pages only on localhost, private networks or HTTPS.
 - Local Whisper transcription (bundled FFmpeg; no system FFmpeg needed), video upload, supported public-link downloads, history, TXT export.
-- Instagram through **your own Meta app** (single post and profile batch with bounded retries); YouTube links are off by default.
+- Instagram through **your own Meta app** (single post and profile batch with bounded retries); YouTube is under development (planned for a future release) and disabled by default.
 - ILIE dashboard and four JSON export modes (master, single post, profile, batch; schema 6.0).
 - Docker Compose, Windows/macOS/Linux install scripts, backup and restore, configurable limits, synthetic demo data, secret scanner.
 
@@ -31,7 +38,7 @@ Then open http://localhost:8000 and finish the setup with the token printed in t
 - **Instagram via Meta**: Connect Instagram, single-post retrieval, profile batch and Business Discovery were never run against Meta, because no Meta credentials are shipped.
   Meta may withhold media URLs, rate-limit, or restrict app/account types; oEmbed needs its own App Review. See `docs/META_SETUP.md` and `docs/KNOWN_LIMITATIONS.md`.
 - **Mobile browsers** reaching your computer over the LAN or HTTPS: documented in `docs/MOBILE_AND_HTTPS.md`, not tested on devices.
-- **YouTube downloads** (off by default) and **public-domain HTTPS deployment**.
+- **YouTube** (under development, disabled by default) and **public-domain HTTPS deployment**.
 
 ## Known limitations
 Instagram extraction is not unrestricted: it depends on your Meta app, permissions, account type and Meta's rate limits. CPU transcription is slower than real time on weak machines.

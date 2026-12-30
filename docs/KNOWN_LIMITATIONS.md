@@ -25,7 +25,7 @@ Meta's APIs, permissions and limits change. The Instagram behaviour described he
 
 ## YouTube
 
-Disabled by default (`YOUTUBE_ENABLED=false`). Automated retrieval from YouTube is restricted by YouTube's terms and is frequently blocked from server addresses. Enable it only if you have checked that your use complies.
+**Under development; planned for a future release.** Disabled by default (`YOUTUBE_ENABLED=false`); treat it as experimental. Automated retrieval from YouTube is restricted by YouTube's terms and is frequently blocked from server addresses. Enable it only if you have checked that your use complies.
 
 ## ILIE analytics
 

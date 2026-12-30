@@ -1,7 +1,7 @@
 # Security
 
 ## Reporting a vulnerability
-Please report security problems privately through GitHub's *Security → Report a vulnerability* feature for this repository (owner: enable it before publishing). Do not open a public issue for an unfixed vulnerability.
+Please report security problems privately through GitHub's *Security → Report a vulnerability* feature of this repository. Do not open a public issue for an unfixed vulnerability.
 
 ## Model
 

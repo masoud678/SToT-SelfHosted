@@ -8,8 +8,16 @@ Paste an Instagram link (or upload a video), get the transcript in the original 
 
 > **Honest scope.** SToT uses only access that Instagram and Meta allow. It does not use cookies, rotate IP addresses or scrape around restrictions. Some posts cannot be retrieved (rate limits, Meta withholding a video file, private accounts); SToT tells you exactly why and offers **Upload Video**. See [Known limitations](docs/KNOWN_LIMITATIONS.md).
 
+## Important notes
+
+- **Self-hosted.** SToT runs independently on your own computer or server. It does not need, and never contacts, any service operated by the author.
+- **Your own Meta credentials.** To use Instagram features you create and configure your own Meta app and connect your own Instagram account ([guide](docs/META_SETUP.md)).
+- **No private data included.** The author's Meta credentials, access tokens, private data and server infrastructure are not included or shared in this repository.
+- **Instagram access has limits.** Which features work depends on Meta's permissions, your account type, App Review and Meta's API restrictions and rate limits.
+- **YouTube is under development.** The integration is not finished and is planned for a future release; it is disabled by default and should be treated as experimental.
+
 ## Contents
-[Features](#features) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Quick start](#quick-start) · [Connect Instagram](#connect-your-own-instagram-account) · [ILIE](#ilie-content-intelligence) · [Platforms and hardware](#supported-platforms-and-hardware) · [Limitations](#known-limitations) · [Privacy and security](#privacy-and-security) · [License](#license) · [Acknowledgments](#dependency-acknowledgments)
+[Important notes](#important-notes) · [Features](#features) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Quick start](#quick-start) · [Connect Instagram](#connect-your-own-instagram-account) · [ILIE](#ilie-content-intelligence) · [Platforms and hardware](#supported-platforms-and-hardware) · [Limitations](#known-limitations) · [Privacy and security](#privacy-and-security) · [License](#license) · [Acknowledgments](#dependency-acknowledgments)
 
 ## Features
 
@@ -95,11 +103,22 @@ Rule-based, local and explainable: topic classification (English/Persian), 20 ho
 | Network | First model download, Instagram access. Uploaded videos work offline |
 | FFmpeg | Bundled through PyAV and `imageio-ffmpeg`; nothing to install |
 
+## Verification status (v1.0.0-beta)
+
+| Area | Status |
+|---|---|
+| Local transcription, upload, history, TXT, ILIE dashboard, four JSON exports | **Tested** on a clean install with real local Whisper (synthetic sample), and by the automated suite |
+| Install scripts and clean start on Windows, Linux, macOS; Docker build and start; test suite on all three systems; secret scan; dependency audit | **Verified by GitHub Actions** (see the Actions tab) |
+| Connect Instagram, single post, profile batch, Business Discovery (Meta) | **Not verified live.** Needs your own Meta app; covered by mocked tests only. Meta may withhold media, rate-limit or restrict accounts. |
+| Mobile browsers (phone or tablet reaching your computer over the LAN or HTTPS) | **Not verified on real devices.** Documented in [docs/MOBILE_AND_HTTPS.md](docs/MOBILE_AND_HTTPS.md). |
+| HTTPS on a public domain (reverse proxy, OAuth callbacks, 2FA for the admin area) | **Not verified live.** Documented; test it yourself before exposing anything to the internet. |
+| YouTube | **Under development**, disabled by default; live tests are skipped |
+
 ## Known limitations
 
 - Instagram frequently rate-limits anonymous access (HTTP 429); Meta does not return video files for some accounts; the owner of an arbitrary pasted post cannot be identified without Meta's oEmbed permission; private accounts, stories and carousels are not supported.
 - Whisper accuracy depends on audio quality and language; no diarization or translation.
-- YouTube is off by default (terms of service). ILIE scores are heuristics.
+- YouTube support is under development (planned for a future release) and disabled by default. ILIE scores are heuristics.
 - Docker deployment was built from the files in this repository; see the test report for exactly what was and was not run.
 
 Full list: [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md).
