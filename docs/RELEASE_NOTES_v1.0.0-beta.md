@@ -16,6 +16,8 @@ pipeline that never activates itself). Runs on your own computer at `http://loca
 
 ## Install in three lines
 Windows `scripts\install.bat` then `scripts\start.bat` · macOS/Linux `./scripts/install.sh && ./scripts/start.sh` · Docker `cp .env.example .env && docker compose up -d --build`.
+Repository: https://github.com/masoud678/SToT-SelfHosted (private until the owner approves publication).
+
 Then open http://localhost:8000 and finish the setup with the token printed in the terminal (or `data/SETUP_TOKEN.txt`).
 
 ## Verified

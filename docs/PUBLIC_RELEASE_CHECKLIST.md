@@ -8,8 +8,8 @@ Nothing has been published. Tick every box before making the repository public. 
 - [ ] **Icon set provenance** confirmed for `static/img/icons.svg` (original work or a permissive set).
 - [ ] **Attribution text** in the footer ("SToT open source") and README is what you want (the earlier hosted edition carried the owner company name in its footer; it was removed from this edition).
 - [ ] **Do not publish a prebuilt Docker image** unless you accept the GPL obligations of the FFmpeg binary inside `imageio-ffmpeg` (see license audit).
-- [ ] GitHub account/organisation and repository name (suggested: `SToT-SelfHosted`); replace `<you>` in README and `docs/INSTALLATION.md`.
-- [ ] Enable GitHub *private vulnerability reporting* (referenced by `SECURITY.md`).
+- [x] Repository: https://github.com/masoud678/SToT-SelfHosted (created **private**; `<you>` placeholders replaced).
+- [ ] Enable GitHub *private vulnerability reporting* (Settings > Security; referenced by `SECURITY.md`) and *secret scanning + push protection*.
 
 ## B. Content already verified in this folder
 - [x] No production database, user data, tokens, owner password or recovery data, ILIE research records, backups, logs or downloaded third-party media (see `docs/SECRET_SCAN_REPORT.md`).
@@ -24,12 +24,22 @@ Nothing has been published. Tick every box before making the repository public. 
 - [ ] Re-run `python tools/scan_secrets.py --history` and `python -m pytest -q` on the final commit.
 - [ ] Confirm `git status` shows no `.env`, `data/`, `research_data/`, `backups/`, `.venv/`.
 - [ ] Review `legal/PRIVACY_POLICY.md` and `legal/TERMS_OF_USE.md` (templates) for your own wording; they are served by every instance at `/legal`.
-- [ ] Run the Docker path once on a machine with Docker (`docker compose up -d --build`, open `/setup`): it was **not** run on the development PC (no Docker there). The included GitHub Actions workflow (`.github/workflows/ci.yml`) does it on the first push; push to a **private** repository first and check that CI is green.
+- [x] (done by CI, run 52663715783) Run the Docker path once on a machine with Docker (`docker compose up -d --build`, open `/setup`): it was **not** run on the development PC (no Docker there). The included GitHub Actions workflow (`.github/workflows/ci.yml`) does it on the first push; push to a **private** repository first and check that CI is green.
 - [ ] Test **Meta-dependent features** with your own Meta app (Connect Instagram, single post, profile batch): they could not be tested live here because the owner's credentials are, by design, not part of this repository.
 - [ ] Record the demo video ([package](video/VIDEO_DEMO_PACKAGE.md)) using only your own account/posts.
 
-## D. At publication
-- [ ] Create the repository as **private**, push, wait for CI, then switch to public.
-- [ ] Add topics (`self-hosted`, `whisper`, `instagram`, `transcription`, `fastapi`), the README screenshots and a release tag `v1.0.0`.
-- [ ] Add the license badge and the demo video link to the README.
+## CI evidence (private repository, commit `Fix CI: executable install scripts...`)
+- [x] Tests on Ubuntu, Windows and macOS: 582 passed, 66 skipped on each (skips = live-credential tests).
+- [x] Install scripts + clean start (`/healthz`, first-run `/setup`, token file, admin API closed to anonymous) on Ubuntu, Windows and macOS.
+- [x] Docker image build and clean startup (health check, first-run page, setup token in the logs).
+- [x] Secret scan of the full history and `pip-audit`.
+- [ ] **Still unverified live:** Meta features with a real Meta app; mobile browsers on a real device; HTTPS on a public domain.
+
+## D. Switching to public (OWNER approval required)
+- [ ] Final owner approval given in writing.
+- [ ] Logo/icon rights confirmed (or replace the assets), see `docs/BRAND_AND_ASSETS.md`.
+- [ ] Optional: replace the copyright holder line in `NOTICE`.
+- [ ] Re-run CI on the final commit; all jobs green.
+- [ ] Settings > General > Change visibility > Public (only the owner does this).
+- [ ] Add topics (`self-hosted`, `whisper`, `instagram`, `transcription`, `fastapi`), publish the release `v1.0.0-beta` (currently a **draft pre-release**) and add the demo-video link.
 - [ ] Do not announce Instagram "unrestricted extraction": keep the *Known limitations* section.

@@ -59,7 +59,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 **Docker (Windows, macOS, Linux):**
 ```bash
-git clone https://github.com/<you>/SToT-SelfHosted.git && cd SToT-SelfHosted
+git clone https://github.com/masoud678/SToT-SelfHosted.git && cd SToT-SelfHosted
 cp .env.example .env
 docker compose up -d --build
 docker compose logs app          # shows the one-time setup token

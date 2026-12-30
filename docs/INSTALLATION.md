@@ -17,7 +17,7 @@ FFmpeg does **not** need to be installed: PyAV and `imageio-ffmpeg` bundle it. N
 ## A. Docker (Windows, macOS, Linux)
 
 ```bash
-git clone https://github.com/<you>/SToT-SelfHosted.git
+git clone https://github.com/masoud678/SToT-SelfHosted.git
 cd SToT-SelfHosted
 cp .env.example .env            # Windows PowerShell: Copy-Item .env.example .env
 docker compose up -d --build
@@ -41,7 +41,7 @@ The port is published on `127.0.0.1` only. Data lives in the named volumes `stot
 
 ### Linux and macOS
 ```bash
-git clone https://github.com/<you>/SToT-SelfHosted.git && cd SToT-SelfHosted
+git clone https://github.com/masoud678/SToT-SelfHosted.git && cd SToT-SelfHosted
 ./scripts/install.sh            # creates .venv, installs requirements, copies .env.example to .env
 ./scripts/start.sh              # foreground;  ./scripts/start.sh --background  and  ./scripts/stop.sh  also exist
 ```

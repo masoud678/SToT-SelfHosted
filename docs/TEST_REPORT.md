@@ -104,3 +104,20 @@ An earlier full-suite run was stopped twice by the operating system for low memo
 - `tools/stot_admin.py` now reads passwords from stdin when it is not attached to a terminal (hang on Windows when piped); `getpass` is still used on a terminal.
 - About/Home wording for a local install: "Limits", "Local, free", "Not enabled (see ENABLED_MODELS)"; app version 1.0.0.
 - Removed stray folders from the release copy (`PREVIEW`, `screenshots`, `research_data.pre-restore`).
+
+## 6. GitHub Actions (private repository https://github.com/masoud678/SToT-SelfHosted)
+
+First run (52662291290) found three real problems, all fixed: the `.sh` scripts were not executable in git (exit 126 on Linux and macOS), and one
+pinned module hash was computed on Windows line endings (failed on all three systems). Second run (52663715783), **all 8 jobs green**:
+
+| Job | Ubuntu | Windows | macOS |
+|---|---|---|---|
+| Regression tests (Python 3.14) | 582 passed, 66 skipped | 582 passed, 66 skipped | 582 passed, 66 skipped |
+| Install script + clean start (health, `/setup`, token file, admin API closed) | pass | pass | pass |
+
+| Job | Result |
+|---|---|
+| Docker build and clean startup (health, `/setup`, setup token in the log) | pass |
+| Secret scan (full history) and `pip-audit` | pass |
+
+The browser (Playwright) tests are not part of CI (they need `RUN_UI=1`); they were run locally as described in section 2.
