@@ -8,7 +8,7 @@ Nothing has been published. Tick every box before making the repository public. 
 - [ ] **Attribution text** in the footer ("SToT open source") and README is what you want (the earlier hosted edition carried the owner company name in its footer; it was removed from this edition).
 - [ ] **Do not publish a prebuilt Docker image** unless you accept the GPL obligations of the FFmpeg binary inside `imageio-ffmpeg` (see license audit).
 - [x] Repository: https://github.com/masoud678/SToT-SelfHosted (created **private**; `<you>` placeholders replaced).
-- [ ] Enable private vulnerability reporting right after going public (not possible while private; see *GitHub security features*).
+- [x] Private vulnerability reporting enabled after going public (2026-12-30).
 
 ## B. Content already verified in this folder
 - [x] No production database, user data, tokens, owner password or recovery data, ILIE research records, backups, logs or downloaded third-party media (see `docs/SECRET_SCAN_REPORT.md`).
@@ -42,8 +42,8 @@ Nothing has been published. Tick every box before making the repository public. 
 
 ## GitHub security features (state on 2026-12-30)
 - [x] Dependabot alerts: enabled. Dependabot security updates: enabled. `.github/dependabot.yml` keeps pip, Docker and Actions up to date.
-- [ ] **Private vulnerability reporting:** not available while the repository is private (GitHub returns 404). Turn it on right after going public: Settings > Advanced Security > Private vulnerability reporting > Enable. `SECURITY.md` points to it.
-- [ ] **Secret scanning and push protection:** not available for a private personal repository ("not available for this repository"). They are free and on by default for public repositories; verify under Settings > Advanced Security right after going public.
+- [x] **Private vulnerability reporting:** enabled 2026-12-30 (verified through the API). `SECURITY.md` points to it.
+- [x] **Secret scanning and push protection:** enabled 2026-12-30 (verified through the API).
 
 ## Asset permissions
 - [ ] **OWNER:** confirm rights for the brand images and the project vector artwork (`docs/ASSET_PERMISSIONS.md`, first two rows). Replace them if unsure.
